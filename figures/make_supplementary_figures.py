@@ -53,7 +53,7 @@ for ax, (col, lab), letter in zip(axes, [('lake depth (m)', 'Lake depth (m)'), (
     ax.set_ylim(-6, 900); ax.set_xlabel(f'{lab}\nn = {len(s)}'); ax.margins(x=0.05)
     ax.set_title(f'$\\rho$ = {r:.2f}\np = {p:.2g}'.replace('-', '−'), fontsize=9, loc='right')
     ax.text(-0.02, 1.03, letter, transform=ax.transAxes, fontsize=12, fontweight='bold', ha='left', va='bottom')
-    print(f'S1 {lab}: rho = {r:.3f}, p = {p:.3f}, n = {len(s)}, negative = {int(neg.sum())}')
+    print(f'S2 {lab}: rho = {r:.3f}, p = {p:.3f}, n = {len(s)}, negative = {int(neg.sum())}')
 axes[0].set_ylabel(QL)
 save(fig, 'FigureS2.png')
 
@@ -62,7 +62,7 @@ ORDER = ['Seepage meter', 'Radioactive tracers', 'Major ions', 'Stable isotopes'
 d = m.dropna(subset=['method']).copy()
 d['period'] = pd.cut(d.year, [0, 1989, 2010, 3000], labels=['Before 1990', '1990–2010', 'After 2010'])
 t = pd.crosstab(d.period, d.method).reindex(columns=ORDER, fill_value=0); share = 100 * t.div(t.sum(1), axis=0)
-print('S2 counts per period:', t.sum(1).to_dict()); print(t.to_string())
+print('S4 counts per period:', t.sum(1).to_dict()); print(t.to_string())
 fig, ax = plt.subplots(figsize=(5.0, 2.6)); left = np.zeros(len(share))
 for c in ORDER:
     ax.barh(range(len(share)), share[c], left=left, color=METHOD_COL[c], edgecolor='0.25', linewidth=0.5, label=c)
@@ -102,5 +102,5 @@ tks = list(range(int(bins[0]), int(np.ceil(bins[-1])) + 1))
 names = {-3: '0.001', -2: '0.01', -1: '0.1', 0: '1', 1: '10', 2: '100', 3: '1000'}
 ax.set_xticks(tks); ax.set_xticklabels([names.get(v, f'$10^{{{v}}}$') for v in tks])
 ax.set_xlabel(QL + ', log scale'); ax.set_ylabel('Number of records')
-print(f'S4: plotted {len(pos)}, omitted {len(d) - len(pos)}, median {med:.3f}, IQR {d.GW_merged.quantile(.25):.3f}-{d.GW_merged.quantile(.75):.3f}')
+print(f'S1: plotted {len(pos)}, omitted {len(d) - len(pos)}, median {med:.3f}, IQR {d.GW_merged.quantile(.25):.3f}-{d.GW_merged.quantile(.75):.3f}')
 save(fig, 'FigureS1.png')
