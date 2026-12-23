@@ -1,0 +1,92 @@
+records with method and discharge: 275 | lakes: 197
+ level              method        factor      stat      p    eff  n   k   p_BH
+record         Darcy's Law       Geology    H=0.55 0.4597 0.0000 18 2.0 0.8415
+record         Darcy's Law  Climate zone    H=0.14 0.9343 0.0000 21 3.0 0.9759
+record         Darcy's Law      Latitude rho=-0.16 0.5016 0.0241 21 NaN 0.8710
+record         Darcy's Law   Temperature rho=-0.15 0.5248 0.0216 21 NaN 0.8710
+record         Darcy's Law Precipitation rho=+0.11 0.6478 0.0112 21 NaN 0.8936
+record          Major ions       Geology    H=3.17 0.0752 0.0942 25 2.0 0.3591
+record          Major ions  Climate zone    H=3.39 0.1838 0.0578 27 3.0 0.5654
+record          Major ions    Lake depth rho=-0.05 0.8734 0.0030 11 NaN 0.9759
+record          Major ions      Latitude rho=+0.44 0.0163 0.1955 29 NaN 0.3591
+record          Major ions   Temperature rho=-0.15 0.4258 0.0236 29 NaN 0.8415
+record          Major ions Precipitation rho=+0.14 0.4628 0.0201 29 NaN 0.8415
+record    Numerical models       Geology    H=1.93 0.5879 0.0000 33 4.0 0.8710
+record    Numerical models  Climate zone    H=7.66 0.0537 0.1502 35 4.0 0.3591
+record    Numerical models    Lake depth rho=+0.00 1.0000 0.0000  8 NaN 1.0000
+record    Numerical models      Latitude rho=-0.17 0.3423 0.0274 35 NaN 0.8415
+record    Numerical models   Temperature rho=+0.35 0.0377 0.1244 35 NaN 0.3591
+record    Numerical models Precipitation rho=+0.03 0.8422 0.0012 35 NaN 0.9759
+record               Other       Geology    H=2.74 0.2538 0.0338 25 3.0 0.6767
+record               Other  Climate zone    H=4.63 0.0988 0.1252 24 3.0 0.3591
+record               Other    Lake depth rho=-0.43 0.0878 0.1819 17 NaN 0.3591
+record               Other      Latitude rho=+0.37 0.0658 0.1341 26 NaN 0.3591
+record               Other   Temperature rho=-0.03 0.8905 0.0008 26 NaN 0.9759
+record               Other Precipitation rho=+0.45 0.0209 0.2031 26 NaN 0.3591
+record Radioactive tracers       Geology    H=0.00 0.9515 0.0000 41 2.0 0.9759
+record Radioactive tracers  Climate zone    H=6.85 0.0326 0.1310 40 3.0 0.3591
+record Radioactive tracers    Lake depth rho=-0.08 0.7159 0.0059 25 NaN 0.9545
+record Radioactive tracers      Latitude rho=-0.03 0.8664 0.0007 43 NaN 0.9759
+record Radioactive tracers   Temperature rho=+0.02 0.8963 0.0004 43 NaN 0.9759
+record Radioactive tracers Precipitation rho=+0.12 0.4470 0.0142 43 NaN 0.8415
+record       Seepage meter       Geology    H=1.59 0.4513 0.0000 65 3.0 0.8415
+record       Seepage meter  Climate zone    H=1.19 0.5520 0.0000 64 3.0 0.8710
+record       Seepage meter      Latitude rho=+0.07 0.5760 0.0049 66 NaN 0.8710
+record       Seepage meter   Temperature rho=-0.01 0.9490 0.0001 66 NaN 0.9759
+record       Seepage meter Precipitation rho=+0.03 0.7982 0.0010 66 NaN 0.9759
+record        Water budget       Geology    H=3.86 0.1455 0.0515 39 3.0 0.4849
+record        Water budget  Climate zone    H=4.49 0.2133 0.0414 40 4.0 0.6093
+record        Water budget    Lake depth rho=-0.10 0.6237 0.0106 25 NaN 0.8910
+record        Water budget      Latitude rho=+0.26 0.0956 0.0679 42 NaN 0.3591
+record        Water budget   Temperature rho=-0.12 0.4521 0.0142 42 NaN 0.8415
+record        Water budget Precipitation rho=+0.26 0.0922 0.0693 42 NaN 0.3591
+  lake         Darcy's Law       Geology    H=0.21 0.6506 0.0000 17 2.0 0.9197
+  lake         Darcy's Law  Climate zone    H=0.05 0.9756 0.0000 20 3.0 0.9960
+  lake         Darcy's Law      Latitude rho=-0.20 0.3979 0.0400 20 NaN 0.8414
+  lake         Darcy's Law   Temperature rho=-0.13 0.5908 0.0164 20 NaN 0.9197
+  lake         Darcy's Law Precipitation rho=+0.11 0.6359 0.0127 20 NaN 0.9197
+  lake          Major ions       Geology    H=3.17 0.0752 0.0942 25 2.0 0.5502
+  lake          Major ions  Climate zone    H=3.39 0.1838 0.0578 27 3.0 0.6485
+  lake          Major ions    Lake depth rho=-0.05 0.8734 0.0030 11 NaN 0.9923
+  lake          Major ions      Latitude rho=+0.44 0.0163 0.1955 29 NaN 0.4067
+  lake          Major ions   Temperature rho=-0.15 0.4258 0.0236 29 NaN 0.8414
+  lake          Major ions Precipitation rho=+0.14 0.4628 0.0201 29 NaN 0.8595
+  lake    Numerical models       Geology    H=2.43 0.2973 0.0213 23 3.0 0.7276
+  lake    Numerical models  Climate zone    H=5.55 0.1359 0.1107 27 4.0 0.6485
+  lake    Numerical models      Latitude rho=-0.11 0.5707 0.0130 27 NaN 0.9197
+  lake    Numerical models   Temperature rho=+0.34 0.0789 0.1184 27 NaN 0.5502
+  lake    Numerical models Precipitation rho=+0.05 0.7936 0.0028 27 NaN 0.9539
+  lake               Other       Geology    H=2.74 0.2538 0.0338 25 3.0 0.7069
+  lake               Other  Climate zone    H=4.63 0.0988 0.1252 24 3.0 0.5502
+  lake               Other    Lake depth rho=-0.43 0.0878 0.1819 17 NaN 0.5502
+  lake               Other      Latitude rho=+0.37 0.0658 0.1341 26 NaN 0.5502
+  lake               Other   Temperature rho=-0.03 0.8905 0.0008 26 NaN 0.9923
+  lake               Other Precipitation rho=+0.45 0.0209 0.2031 26 NaN 0.4067
+  lake Radioactive tracers       Geology    H=1.08 0.2985 0.0028 31 2.0 0.7276
+  lake Radioactive tracers  Climate zone    H=3.51 0.1731 0.0558 30 3.0 0.6485
+  lake Radioactive tracers    Lake depth rho=-0.02 0.9233 0.0005 23 NaN 0.9960
+  lake Radioactive tracers      Latitude rho=+0.05 0.7711 0.0029 32 NaN 0.9539
+  lake Radioactive tracers   Temperature rho=-0.05 0.8046 0.0021 32 NaN 0.9539
+  lake Radioactive tracers Precipitation rho=+0.11 0.5670 0.0110 32 NaN 0.9197
+  lake       Seepage meter       Geology    H=3.06 0.2162 0.0213 53 3.0 0.6485
+  lake       Seepage meter  Climate zone    H=0.83 0.6603 0.0000 52 3.0 0.9197
+  lake       Seepage meter      Latitude rho=+0.11 0.4315 0.0119 54 NaN 0.8414
+  lake       Seepage meter   Temperature rho=-0.04 0.7831 0.0015 54 NaN 0.9539
+  lake       Seepage meter Precipitation rho=-0.00 0.9960 0.0000 54 NaN 0.9960
+  lake        Water budget       Geology    H=2.24 0.3268 0.0079 33 3.0 0.7498
+  lake        Water budget  Climate zone    H=2.32 0.5079 0.0000 34 4.0 0.9004
+  lake        Water budget    Lake depth rho=-0.01 0.9648 0.0001 20 NaN 0.9960
+  lake        Water budget      Latitude rho=+0.21 0.2105 0.0457 36 NaN 0.6485
+  lake        Water budget   Temperature rho=-0.04 0.8072 0.0018 36 NaN 0.9539
+  lake        Water budget Precipitation rho=+0.22 0.1893 0.0501 36 NaN 0.6485
+saved results/within_method_tests.csv
+                      n  lakes  median
+method                                
+Darcy's Law          21     20   0.177
+Major ions           29     29   0.284
+Numerical models     35     27   0.043
+Other                26     26   0.092
+Radioactive tracers  43     32   0.655
+Seepage meter        66     54   1.400
+Stable isotopes      13     13   0.279
+Water budget         42     36   0.205

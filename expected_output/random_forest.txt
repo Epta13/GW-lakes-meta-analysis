@@ -1,0 +1,20 @@
+1  grouped cross-validation, 290 records, 100 fold assignments, 99 permutations
+grouped by lake (203 groups)
+   rho: median 0.223, 2.5th-97.5th percentile 0.152 to 0.275, range 0.134 to 0.288
+   R2:  median -0.056, 2.5th-97.5th percentile -0.154 to 0.028, range -0.201 to 0.053
+   permutation null of rho: 95th percentile 0.081; p for the median rho = 0.010; rho above the 95th percentile of the null in 100 of 100 assignments; R2 above 0 in 9
+grouped by publication (133 groups)
+   rho: median 0.232, 2.5th-97.5th percentile 0.093 to 0.305, range 0.057 to 0.346
+   R2:  median 0.043, 2.5th-97.5th percentile -0.124 to 0.116, range -0.179 to 0.145
+   permutation null of rho: 95th percentile 0.103; p for the median rho = 0.010; rho above the 95th percentile of the null in 96 of 100 assignments; R2 above 0 in 73
+2  random 5-fold cross-validation, records and lake medians
+records 290 R2 = 0.115, rho = 0.309, p = 7.4e-08
+lakes 202 R2 = 0.038, rho = 0.329, p = 1.7e-06
+3  permutation importance, records at or above 1.5 cm/day versus the rest, 100 fold assignments (lakes kept together)
+   AUC (pooled out-of-fold): median 0.624, 2.5th-97.5th percentile 0.589 to 0.675, range 0.555 to 0.680
+   geology_group: mean drop in AUC 0.041 (2.5th-97.5th percentile 0.011 to 0.063); largest drop in 22 of 100 assignments
+   broad_climate: mean drop in AUC 0.003 (2.5th-97.5th percentile -0.020 to 0.022); largest drop in 0 of 100 assignments
+   lake depth (m): mean drop in AUC 0.040 (2.5th-97.5th percentile 0.018 to 0.067); largest drop in 14 of 100 assignments
+   latitude: mean drop in AUC 0.012 (2.5th-97.5th percentile -0.025 to 0.048); largest drop in 0 of 100 assignments
+   temperature_calculated: mean drop in AUC 0.015 (2.5th-97.5th percentile -0.024 to 0.043); largest drop in 0 of 100 assignments
+   precipitation_calculated: mean drop in AUC 0.052 (2.5th-97.5th percentile 0.017 to 0.090); largest drop in 64 of 100 assignments

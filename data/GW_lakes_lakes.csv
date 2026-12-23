@@ -1,0 +1,210 @@
+lake_id,lake_name_unique,country,latitude,longitude,n_records,n_records_used,gw_discharge_median_cm_per_day,lake_area_km2,area_differs_between_records,lake_depth_m,gw_share_of_lake_water_budget_pct,geology_group,koppen_code,koppen_description,climate_zone_broad,climate_differs_between_records,mean_annual_temperature_C,mean_annual_precipitation_mm
+L001,Abiyata Lake,Ethiopia,7.614455,38.602918,3,3,0.03608419646,205.0,False,7.6,,Volcanic,Aw,"Tropical, savannah",Tropical,False,20.7,806
+L002,Ahveroinen lake,Finland,64.602608,26.488325,1,1,1.49,0.0373002572545813,False,,,Volcanic,Dfc,"Cold, no dry season, cold summer",Continental,False,2.7,633
+L003,Ainsworth Lake,Australia,-28.783326,153.591744,2,2,0.685,0.125,False,4.4,0.37,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,20.0,1670
+L004,Alexander Lake,Canada,48.29039,-80.583891,1,1,0.65,0.163060064675631,False,,,Glacial sediments,Dfb,"Cold, no dry season, warm summer",Continental,False,2.3,780
+L005,Ammelshainersee,Germany,51.297015,12.606999,2,2,18.7339625,0.53,False,10.0,17.61,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,10.0,606
+L006,Aral Sea,Kazachstan,45.173954,59.674108,1,1,0.478973,17160.0,False,,,Sedimentary (siliciclastic),BWk,"Arid, desert, cold",Arid,False,9.8,116
+L007,Ardensee,Germany,52.891185,11.475826,1,1,0.06769361974,5.14,False,30.0,,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,10.0,594
+L009,Ashumet Pond,USA,41.633321,-70.534146,3,3,47.7,0.8880197979047862,False,,,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,10.7,1222
+L010,Awassa Lake,Ethiopia,7.06097,38.441655,2,2,0.13348200065,129.0,False,11.0,,Volcanic,Aw,"Tropical, savannah",Tropical,False,19.9,1026
+L011,Azigza Lake,Marocco,32.97396,-5.445234,1,1,0.9726027397,0.4,False,,,Carbonate/evaporite,Csa,"Temperate, dry summer, hot summer",Temperate,False,13.3,616
+L012,Badan,China,39.553517,102.360288,1,1,0.75,0.5256947786923675,False,4.15,,Sedimentary (siliciclastic),BWk,"Arid, desert, cold",Arid,False,9.6,104
+L013,Baikal Lake,Russia,53.461314,108.112652,1,1,0.009500342444,31722.0,False,,,Sedimentary (siliciclastic),BSk,"Arid, steppe, cold",Arid,False,-0.3,288
+L014,Balkhash Lake,Kazakhstan,46.258875,74.358208,2,1,0.0002639492148,16400.0,False,,,Sedimentary (siliciclastic),BWk,"Arid, desert, cold",Arid,False,7.6,147
+L015,Barco Lake,USA,29.676083,-82.008608,2,2,0.14220681075,0.13,False,4.8,14.0,Carbonate/evaporite,Cfa,"Temperate, no dry season, hot summer",Temperate,False,20.8,1344
+L016,Bass Lake,USA,45.068402,-92.65136,1,1,0.02493150685,159.8,False,20.0,,Crystalline/metamorphic,Dfa,"Cold, no dry season, hot summer",Continental,False,7.5,824
+L017,Big Muskellunge Lake,USA,46.009179,-89.700126,1,1,0.0726027397260273,3.634,False,7.5,16.0,Glacial sediments,Dfb,"Cold, no dry season, warm summer",Continental,False,4.9,863
+L018,Black Lake,Italy,41.454118,13.12472,1,1,30.3518,0.013,False,,,Carbonate/evaporite,Csa,"Temperate, dry summer, hot summer",Temperate,False,16.6,937
+L019,Blue Lake,Australia,-37.847413,140.777676,1,1,2.07,0.5956847650132886,False,,,Glacial sediments,Csb,"Temperate, dry summer, warm summer",Temperate,False,14.1,733
+L020,Botos Lake,Costa Rica,10.187114,-84.227319,1,1,15.552,0.1,False,,,Sedimentary (siliciclastic),Cwb,"Temperate, dry winter, warm summer",Temperate,False,16.4,2982
+L021,Butler Lake,USA,28.487647,-81.55435,3,3,0.3,4.009920304005695,True,4.2,0.56,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.2,1298
+L022,Caspain Sea,Caspian Sea,42.102372,50.459571,1,1,0.002363106007,371000.0,False,,,Sedimentary (siliciclastic),BWk,"Arid, desert, cold",Arid,False,13.6,181
+L023,Chad Lake,Africa,13.074156,14.518877,1,1,1.941369863,2000.0,False,,,Sedimentary (siliciclastic),BWh,"Arid, desert, hot",Arid,False,28.1,313
+L024,Chitlapakkam Lake,India,12.934004,80.136265,1,1,47.2392,0.19,False,,,Crystalline/metamorphic,Aw,"Tropical, savannah",Tropical,False,28.6,1343
+L025,Clear Lake (USA #1),USA,28.523105,-81.409568,3,3,0.3,1.441737158031691,False,3.7,0.36,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.2,1292
+L026,Clear Lake (USA #2),USA,39.052764,-122.844496,1,1,0.0003302891933,180.0,False,,,Sedimentary (siliciclastic),Csa,"Temperate, dry summer, hot summer",Temperate,False,15.0,841
+L027,Clear Lake (USA #3),USA,43.125662,-93.422236,1,1,2.9,14.68,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,8.1,849
+L028,Cociti Lake,USA,35.629343,-106.316592,1,0,,3.22,False,,,Sedimentary (siliciclastic),BSk,"Arid, steppe, cold",Arid,False,12.6,298
+L029,Colgada Lake,Spain,38.960162,-2.875403,1,1,10.2,1.03,False,,,Crystalline/metamorphic,BSk,"Arid, steppe, cold",Arid,False,14.5,421
+L030,Columbia Lake,USA,44.328997,-89.175123,1,1,0.329,0.0025016280093526,False,,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,7.6,825
+L031,Cottonwood Lake,USA,47.099523,-99.09872,2,1,0.0009298534448,0.02,False,,0.19,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,5.0,494
+L032,Crystal Lake area,USA,42.209235,-88.302472,1,1,0.05949031808,1.59,False,,,Glacial sediments,Dfa,"Cold, no dry season, hot summer",Continental,False,9.4,921
+L033,Cudgen Lake,Australia,-28.322195,153.555217,2,2,0.3225,1.165,True,,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,20.3,1649
+L034,Da Qaidam Lake,Tibet,37.851676,95.269574,1,1,0.25,40.0,False,1.0,69.10000000000001,Sedimentary (siliciclastic),BWk,"Arid, desert, cold",Arid,False,2.2,90
+L035,Dart's Lake,USA,43.796026,-74.862984,2,2,1.665,0.56,False,,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,5.8,1264
+L036,Dead Sea,Israel/Jordan,31.49471,35.474707,3,3,49.38,605.02,False,400.0,,Carbonate/evaporite,BSh,"Arid, steppe, hot",Arid,False,25.1,222
+L037,Deep Lake,USA,43.780924,-89.645839,1,1,0.274,0.1508675038735172,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,8.1,878
+L038,Devils Lake,USA,43.416332,-89.732363,1,1,0.34,1.531699818981944,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,8.2,904
+L039,Dickson Lake,Canada,45.794359,-78.213214,1,1,15.5,,False,,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,4.4,900
+L040,Dimmock Pond,USA,42.149065,-72.49071,1,1,1.74,0.042,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,10.3,1192
+L041,Dongting Lake,China,28.826939,112.69534,1,1,2.04191502,2820.5,False,,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,18.0,1445
+L042,East Lake Tohopekaliga,USA,28.295801,-81.284434,2,2,0.3485931241,48.43,False,5.8,14.3,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.5,1302
+L043,East Long Lake,USA,46.236364,-89.494471,1,1,0.4,0.0231,False,5.42,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,4.6,880
+L044,Egirdir Lake,Turkey,38.057411,30.888475,1,1,0.06477576309,482.0,False,,0.77,Crystalline/metamorphic,Csa,"Temperate, dry summer, hot summer",Temperate,False,13.1,572
+L045,Emrick Lake,USA,43.800369,-89.593881,1,1,0.123,0.1546193497358716,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,8.0,856
+L046,Ezu Lake,Japan,32.770638,130.751782,1,1,70.0,0.5,False,,0.82,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,17.7,2220
+L047,Fish Lake,USA,43.287574,-89.653487,1,1,0.027,0.0036962700750807,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,8.4,922
+L048,Five Mile Pond,USA,42.141491,-72.511384,1,1,1.42,0.143,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,10.6,1170
+L049,Five-0 Lake,USA,30.421781,-85.664053,1,1,4.917272727,0.11,False,9.8,46.0,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,19.8,1557
+L050,Flax Pond,USA,41.589088,-70.56804,1,1,0.1750690909,0.11,False,6.7,,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,10.8,1196
+L051,Fuerte de Piedra Playa lake,Spain,37.109701,-4.770464,1,1,0.02435312024,13.5,False,,,Crystalline/metamorphic,Csa,"Temperate, dry summer, hot summer",Temperate,False,16.8,540
+L052,Furnas Lake,Portugal,37.757925,-25.332407,1,1,0.104457085,1.87,False,,20.0,Volcanic,Csb,"Temperate, dry summer, warm summer",Temperate,False,15.9,1146
+L053,Gravel Pit Lake 1,Austria,47.986431,13.950144,1,1,1.11,0.038,False,5.2,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,9.1,1218
+L054,Gravel Pit Lake 2,Austria,47.986431,13.950144,1,1,1.19,0.164,False,6.4,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,9.1,1218
+L055,Gravel Pit Lake 3,Austria,47.986431,13.950144,1,1,2.54,0.059,False,2.3,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,9.1,1218
+L056,Gravel Pit Lake 4,Austria,47.986431,13.950144,1,1,1.32,0.06,False,5.6,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,9.1,1218
+L057,Gravel Pit Lake 5,Austria,47.986431,13.950144,1,1,4.17,0.086,False,4.2,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,9.1,1218
+L058,Great Salt Lake,USA,40.751804,-112.199328,3,2,12.4,4400.0,False,8.0,,Crystalline/metamorphic,BSk,"Arid, steppe, cold",Arid,True,11.6,414
+L059,Green Lake,Italy,41.455777,13.123148,1,1,459.0,0.009,False,,,Carbonate/evaporite,Csa,"Temperate, dry summer, hot summer",Temperate,False,16.6,937
+L060,Haines Lake,USA,28.091861,-81.708574,3,3,1.0,2.894937024340871,False,2.1,0.48,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.4,1290
+L061,Hamilton Harbor,Canada,43.296555,-79.826794,2,2,2.035,21.5,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,9.3,889
+L062,Harp Lake,Canada,45.379212,-79.135139,2,0,,0.71,False,,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,5.4,1024
+L063,Honda Lake,Spain,36.756311,-2.951676,1,1,-3.033878884,0.0801,False,1.1,,Sedimentary (siliciclastic),BSh,"Arid, steppe, hot",Arid,False,18.4,357
+L064,Huron Lake,Canada,44.656279,-80.031414,2,2,0.00456179316195,29795.0,True,,1.1,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,True,7.5,917
+L065,Island Lake,USA,41.736848,-102.398195,1,0,,4.7,False,,,Glacial sediments,BSk,"Arid, steppe, cold",Arid,False,9.4,448
+L066,Issyk-Kul,Kyrgyzstan,42.41914,77.216583,1,1,0.06589375,6236.69,False,,,Sedimentary (siliciclastic),BSk,"Arid, steppe, cold",Arid,False,8.2,321
+L067,Jasper Lake,Australia,-34.410179,115.680663,1,1,0.075042,4.5,False,,45.0,Volcanic,Csb,"Temperate, dry summer, warm summer",Temperate,False,16.0,1100
+L068,Josephine Lake,USA,27.401448,-81.451618,3,3,1.6,2.96250062089643,True,1.8,0.43,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.8,1295
+L069,Kerr Lake,USA,29.359214,-81.778317,1,0,,17.33,False,,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,21.3,1359
+L070,Kleiner Gollinsee,Germany,53.028403,13.588134,1,1,0.2548989899,0.033,False,1.8,,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,9.4,596
+L071,Knappensee,Germany,49.291383,12.174759,1,1,0.13638854,0.55,False,4.0,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,9.2,679
+L072,Knopp's Pond,USA,42.587317,-71.522759,1,1,2.62,0.251,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,9.9,1180
+L073,Koronia Lake,Greece,40.685285,23.147546,1,1,0.295890411,15.0,False,,,Sedimentary (siliciclastic),BSk,"Arid, steppe, cold",Arid,False,15.2,525
+L074,La Salada,Argentina,-38.267012,-59.15022,1,1,0.2838923004,5.8,False,2.8,,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,14.3,823
+L075,Lacasse Lake,Canada,46.156996,-74.493886,1,1,0.59269622,0.027164,False,2.1,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,4.1,1152
+L076,Laguna Tuyajto,Chile,-23.941828,-67.591715,1,1,0.5977272727,2.2,False,60.0,,Volcanic,BWk,"Arid, desert, cold",Arid,False,2.7,162
+L077,Lake Anna ,USA,38.08167,-77.812358,1,1,0.019,0.0074387498355297,False,,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,14.4,1116
+L078,Lake Apopka,USA,28.633026,-81.629871,1,1,1.4,,False,,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.0,1270
+L079,Lake Biwa,Japan,35.248646,136.082558,3,3,0.6549863497,669.26,False,41.0,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,15.7,1726
+L080,Lake Bysjon,Sweden,55.675472,13.544771,1,1,0.216,0.1015358063669079,False,,,Crystalline/metamorphic,Cfb,"Temperate, no dry season, warm summer",Temperate,False,8.4,697
+L081,Lake Calado,Brazil,-3.308705,-60.572285,1,1,3.9,,False,,,Sedimentary (siliciclastic),Af,"Tropical, rainforest",Tropical,False,27.1,2292
+L082,Lake Camaleao,Brazil,-3.238676,-59.938929,3,3,1.73,0.2343349218909871,False,,,Sedimentary (siliciclastic),Af,"Tropical, rainforest",Tropical,False,27.4,2245
+L083,Lake Conway,USA,28.469542,-81.351472,1,1,1.2,7.39,False,,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.3,1302
+L084,Lake Erie,USA,41.737894,-83.354621,3,3,0.01033231201,25744.48,False,18.0,2.3,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,True,10.5,855
+L085,Lake Hampen,Denmark,56.019116,9.391878,2,2,1.07,0.7291185947086842,False,,,Crystalline/metamorphic,Cfb,"Temperate, no dry season, warm summer",Temperate,False,8.3,828
+L086,Lake Kinneret,Israel,32.819892,35.587283,4,3,0.16,166.0,False,,,Sedimentary (siliciclastic),BSh,"Arid, steppe, hot",Arid,False,21.7,435
+L087,Lake Lorraine,USA,42.146137,-72.513771,1,1,1.75,0.115,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,10.6,1170
+L088,Lake Lucerne,USA,28.079085,-81.68372,2,2,0.0715,0.178,False,4.57,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.5,1277
+L089,Lake Mead,USA,36.141447,-114.442275,1,1,4.3,,False,,,Crystalline/metamorphic,BWh,"Arid, desert, hot",Arid,False,22.5,168
+L090,Lake Mendota,USA,43.104891,-89.419438,3,3,0.18,39.4,False,12.1,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,8.6,900
+L091,Lake Metigoshe,USA,48.978846,-100.357842,1,1,0.04,0.0561765700992198,False,,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,2.7,501
+L092,Lake Michigan,USA,43.919756,-87.084022,3,3,0.01,58031.27,False,,2.4,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,8.3,835
+L094,Lake Oneida,USA,43.20193,-75.887416,1,1,0.2,,False,,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,9.0,1217
+L095,Lake Persimmon,USA,27.354898,-81.406324,1,1,0.0063,0.1472023532641989,False,,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.9,1296
+L096,Lake Piaseczno,Poland,51.384294,23.029403,1,1,0.047,0.7104888119016896,False,,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,8.6,567
+L097,Lake Sallie,USA,46.771792,-95.894582,1,1,2.37,4.92,False,,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,5.1,650
+L098,Lake St Clair,USA,42.493484,-82.739273,1,1,0.08,,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,10.0,883
+L099,Lake Tahoe,USA,39.08854,-120.050353,2,2,9.02,,False,,,Crystalline/metamorphic,Dsb,"Cold, dry summer, warm summer",Continental,False,8.4,733
+L100,Lake Washington,USA,28.144157,-80.745166,2,2,0.13795257868,17.65,True,,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.9,1281
+L101,Landing Lake,USA,61.266254,-163.240946,1,1,2.15,0.36,False,0.53,,Sedimentary (siliciclastic),Dfc,"Cold, no dry season, cold summer",Continental,False,-0.2,588
+L102,Langano Lake,Ethiopia,7.604069,38.754903,2,2,0.103633114975,230.0,False,17.0,,Volcanic,Aw,"Tropical, savannah",Tropical,False,20.5,948
+L103,Lebedyne Lake,Ukraine,50.552016,34.459077,1,1,-0.04198,0.5,False,,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,8.1,568
+L105,Little Sandy Bottom Pond,USA,42.041228,-70.831164,1,1,0.87,0.219,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,10.6,1256
+L104,Little lagoon,USA,30.246337,-87.746858,1,1,1.45,10.5,False,1.5,0.01,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,20.8,1525
+L106,Long Lake (Canada #1),Canada,44.623302,-63.640376,1,1,4.0,0.0527259972681136,False,,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,7.1,1478
+L107,Long Lake (USA #2),USA,45.075318,-93.202726,1,1,13.0,1.155271712645741,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,7.8,806
+L108,Loon Pond,USA,42.143526,-72.499207,1,1,1.38,0.102,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,10.3,1192
+L109,Lost Lake,USA,42.59531,-71.522599,1,1,1.16,0.575,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,9.9,1180
+L110,Lower Nashotah Lake,USA,43.077569,-88.434198,1,1,0.6,0.000842597869571,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,8.7,879
+L111,Lower Sylvan Pond,USA,43.609089,-74.938572,1,1,0.005,0.59,False,2.5,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,5.9,1312
+L112,Manguiera,Brasil,-33.149632,-52.769669,1,1,0.6,900.0,False,4.5,0.01,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,18.0,1223
+L113,Maninjau Lake,Indonesia,-0.328747,100.195754,1,1,0.6214082288,102.26,False,,,Sedimentary (siliciclastic),Af,"Tropical, rainforest",Tropical,False,23.6,3714
+L114,Marina lagoon,Egypt,30.834284,28.986829,1,1,6.0,4.0,False,3.5,0.03,Sedimentary (siliciclastic),BWh,"Arid, desert, hot",Arid,False,21.0,124
+L115,Mariout Lake,Egypt,31.154808,29.898333,1,1,0.1679662803,65.0,False,1.0,1.2,Carbonate/evaporite,BWh,"Arid, desert, hot",Arid,False,21.2,180
+L116,Marl Lake,USA,44.323434,-89.191483,1,1,0.356,0.0342592872965689,False,,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,7.6,825
+L117,Mermaid lake,Australia,-27.003233,153.167399,1,1,3.4,0.067429,False,0.4,6.5,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,20.9,1302
+L118,Miage Lake,Italy,45.778231,6.870806,1,1,0.756,0.04,False,,,Glacial sediments,ET,"Polar, tundra",Polar,False,-0.8,1680
+L119,Mining Lake Plessa 117,Germany,51.515022,13.659949,3,3,0.23,0.95,False,,,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,10.0,594
+L120,Mirror Lake,USA,43.9438,-71.692766,4,2,0.1095,1.35,True,5.75,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,6.7,1110
+L121,Mishawum Lake,USA,42.509028,-71.138777,1,1,0.5747126437,0.1,False,2.2,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,10.3,1135
+L122,Mountain Lake,USA,27.931834,-81.585531,1,1,0.813,4.83,False,,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.6,1281
+L123,Mykiss Lake,Canada,45.6765,-78.223,1,1,2.9,0.2460852208837434,False,,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,4.4,906
+L124,Myvatn Lake,Iceland,65.601628,-16.994181,1,1,7.003512564,37.01,False,,,Volcanic,ET,"Polar, tundra",Polar,False,2.2,694
+L125,Naivasha Lake,Kenya,-0.764425,36.351575,2,2,-0.0022834349,139.0,False,4.0,,Volcanic,Cfb,"Temperate, no dry season, warm summer",Temperate,False,18.2,806
+L126,Nam Co Lake,China,30.725357,90.632281,1,1,0.03936110408,2026.0,False,,,Sedimentary (siliciclastic),ET,"Polar, tundra",Polar,False,-0.3,394
+L127,Narrow Lake,Canada,54.619624,-113.616439,4,4,0.0725,1.1,False,,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,2.2,510
+L128,Nashawannuck Pond,USA,42.261008,-72.666122,1,1,0.43,0.113,False,,,Glacial sediments,Dfa,"Cold, no dry season, hot summer",Continental,False,10.2,1196
+L129,Nasser Lake,Egypt,22.718305,32.46112,2,1,0.001603158598,5249.91,False,,,Sedimentary (siliciclastic),BWh,"Arid, desert, hot",Arid,False,27.5,2
+L130,Newnans Lake,USA,29.649968,-82.239546,3,3,0.5,14.900790099729592,True,1.5,0.002,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,20.8,1310
+L131,Nueva Lake,Spain,36.751767,-2.95072,1,1,0.3051154178,0.2604,False,2.3,,Sedimentary (siliciclastic),BSh,"Arid, steppe, hot",Arid,False,18.4,357
+L132,Näsijärvi Lake,Finland,61.65953,23.725694,1,1,-6.051850695e-05,256.12,False,,,Glacial sediments,Dfb,"Cold, no dry season, warm summer",Continental,False,4.9,635
+L133,Okeechobee Lake,USA,26.955564,-80.794328,1,1,0.0001660986201,1890.69,False,,,Sedimentary (siliciclastic),Aw,"Tropical, savannah",Tropical,False,23.6,1266
+L134,Ontario Lake,USA,43.455058,-77.483396,2,2,0.0096318973245,19011.0,False,,0.9,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,9.3,942
+L135,Pallette Lake,USA,46.066754,-89.603744,1,1,0.02064177144,0.73,False,18.0,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,4.9,857
+L136,Par Pond,USA,33.25843,-81.522932,1,1,0.64,10.68,False,18.0,21.5,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,18.0,1221
+L137,Parker Lake,USA,43.77504,-89.634432,1,1,0.383,0.2565134152721975,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,8.1,878
+L138,Perch Lake,Canada,46.033505,-77.374811,3,3,4.04,0.3655251503768724,True,2.0,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,5.2,850
+L139,Peter Lake,USA,46.252805,-89.503575,1,1,0.65,0.0267,False,5.7,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,4.6,883
+L140,Pickerel Lake,USA,44.317835,-89.323902,1,1,0.055,0.001369993661487,False,,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,7.3,841
+L141,Poyang Lake,China,29.146565,116.241216,10,7,0.2091185568,2108.0,True,5.1,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,18.5,1732
+L142,Pretty Lake (USA #1),USA,42.955199,-88.499044,1,0,,0.06,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,8.7,902
+L143,Pretty Lake (USA #2),USA,41.575206,-85.24987,1,1,0.2,0.745,False,1.6,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,9.8,959
+L144,Pátzcuaro Lake,Mexico,19.623766,-101.642478,1,1,0.18103267,130.0,False,,,Volcanic,Cwb,"Temperate, dry winter, warm summer",Temperate,False,16.4,1011
+L145,Qinghai Lake,China,36.913522,100.159359,2,2,0.3500549324799999,4369.0,False,19.0,,Carbonate/evaporite,Dwc,"Cold, dry winter, cold summer",Continental,False,1.1,367
+L146,Richmond Pond,USA,42.415803,-73.32515,1,1,0.74,0.866,False,,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,8.2,1183
+L147,Rotorua Lake,New Zealand,-38.08675,176.271619,1,1,2.09,7.381910597459746e-05,False,,,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,12.9,1617
+L148,Round Lake (USA #1),USA,28.12094,-82.500152,1,1,0.0,0.349,False,2.1,0.0,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.4,1339
+L149,Round Lake (USA #2),USA,44.337723,-89.167204,1,1,0.548,0.0052085737390235,False,,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,7.6,825
+L163,SM8,Canada,56.2133,-111.20074,1,1,0.06,1.91,False,0.9,0.56,Sedimentary (siliciclastic),Dfc,"Cold, no dry season, cold summer",Continental,False,0.2,506
+L150,Saemangeum tidal lake,South Korea,35.820222,126.482758,1,1,14.97457627,118.0,False,,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,13.5,251
+L151,Salada de Chiprana Lake,Spain,41.239947,-0.183371,1,1,0.0873972602739726,0.31,False,4.2,13.0,Carbonate/evaporite,BSk,"Arid, steppe, cold",Arid,False,17.0,355
+L152,Schulzensee,Germany,53.247341,13.274432,1,1,0.455375,0.04,False,2.0,,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,9.2,597
+L153,Scott Lake,Canada,45.486407,-78.722205,1,1,3.4,0.0333875627485814,False,,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,4.6,1044
+L154,Senftenberg Lake,Germany,51.500882,14.013873,1,1,0.2592,13.0,False,,,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,10.1,609
+L155,Shala Lake,Ethiopia,7.472731,38.507445,2,2,0.1174418173649999,328.93,False,8.6,,Volcanic,Aw,"Tropical, savannah",Tropical,False,20.8,834
+L156,Shingobee Lake,USA,47.003676,-94.688892,4,3,13.8,0.7,False,,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,4.8,690
+L157,Shipp Lake,USA,28.002447,-81.742276,3,3,0.1,1.116189863357144,False,1.5,0.07,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.4,1290
+L158,Sibayi Lake,South Africa,-27.34739,32.681992,1,1,0.13497432,64.0,False,,,Sedimentary (siliciclastic),Aw,"Tropical, savannah",Tropical,False,22.9,772
+L159,Sihailongwan Lake,China,42.288287,126.608404,1,1,0.04726027397,0.4,False,50.0,,Sedimentary (siliciclastic),Dwb,"Cold, dry winter, warm summer",Continental,False,3.5,850
+L160,Silver Lake,USA,42.565811,-71.188112,1,1,1.64,0.115,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,10.3,1135
+L161,Simcoe Lake,Canada,44.448325,-79.369109,3,3,0.02650181427,744.1,False,14.9,11.5,Glacial sediments,Dfb,"Cold, no dry season, warm summer",Continental,False,7.2,896
+L162,Skærsø,Denmark,55.583193,9.276553,1,1,0.5,0.16,False,1.5,,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,8.6,863
+L164,Snake Lake,USA,45.89884,-89.694274,1,1,0.1416,0.36,False,5.5,,Glacial sediments,Dfb,"Cold, no dry season, warm summer",Continental,False,5.1,838
+L165,South Sumajaran Lake,China,39.790236,102.424415,1,1,0.06740595782,1.26,False,11.0,,Sedimentary (siliciclastic),BWk,"Arid, desert, cold",Arid,False,9.5,96
+L166,South Welsby lagoon,Australia,-26.965081,153.152849,1,1,5.4,0.003137,False,0.3,14.9,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,20.9,1384
+L167,Sparkling Lake,USA,46.009179,-89.700126,5,5,1.18,0.64,True,10.9,25.0,Glacial sediments,Dfb,"Cold, no dry season, warm summer",Continental,False,4.9,863
+L168,Spring Lake,Australia,-25.28293,131.929524,1,1,0.01333333333,15.0,False,,,Sedimentary (siliciclastic),BWh,"Arid, desert, hot",Arid,False,22.4,243
+L169,Square Lake,USA,45.156271,-92.803419,1,1,13.1,0.814554416000216,False,,,Crystalline/metamorphic,Dfa,"Cold, no dry season, hot summer",Continental,False,7.4,826
+L170,St. Lucia Lake,South Africa,-28.00029,32.46521,1,1,0.1,350.0,False,,,Sedimentary (siliciclastic),Aw,"Tropical, savannah",Tropical,False,22.6,849
+L171,Starr Lake,USA,27.957042,-81.587659,2,2,0.239863015,0.41,False,9.5,,Carbonate/evaporite,Cfa,"Temperate, no dry season, hot summer",Temperate,False,22.6,1281
+L172,Stechlin Lake,Germany,53.152389,13.026491,3,2,15.657882352949999,4.25,False,22.8,,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,9.2,613
+L173,Stetson Pond,USA,42.027822,-70.826581,1,1,1.3,0.338,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,10.6,1256
+L174,Stockton pits,Australia,-33.382848,116.227468,1,1,0.04333333333,0.15,False,30.0,,Sedimentary (siliciclastic),Csa,"Temperate, dry summer, hot summer",Temperate,False,16.1,806
+L175,Stringer Lake,Canada,45.428342,-78.511495,1,1,5.1,0.3590444689866298,False,,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,4.5,1010
+L176,Superior Lake,USA,47.688863,-87.288483,1,1,0.003051776427,82103.0,False,,1.6,Sedimentary (siliciclastic),Dfc,"Cold, no dry season, cold summer",Continental,False,4.3,824
+L177,Swan Lake,Iceland,64.011521,-16.905185,1,1,355.6666666666666,0.0015,False,2.5,,Glacial sediments,ET,"Polar, tundra",Polar,False,3.2,2109
+L178,Sylvan Lake,Canada,52.360986,-114.166245,1,1,0.1088208936,42.8,False,,4.3,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,3.2,509
+L179,Taihu Lake,China,31.230671,120.128663,2,1,0.001741248097,2250.0,False,,,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,16.8,1175
+L180,Tana Lake,Ethiopia,12.014753,37.309312,2,2,0.006713186563,3673.0,False,,0.07,Crystalline/metamorphic,Aw,"Tropical, savannah",Tropical,False,20.3,1199
+L181,Terkos Lake,Turkey,41.338715,28.569589,1,1,0.02036230026,39.01,False,,,Sedimentary (siliciclastic),Csa,"Temperate, dry summer, hot summer",Temperate,False,14.7,725
+L182,Texcoco Lake,Mexico,19.419423,-99.133033,1,1,7.037037037e-07,5400.0,False,,,Sedimentary (siliciclastic),Cwb,"Temperate, dry winter, warm summer",Temperate,False,16.7,782
+L183,Thorisvatn,Iceland,64.260953,-18.892408,1,1,1.178047949,88.01,False,,,Volcanic,ET,"Polar, tundra",Polar,False,1.5,1380
+L184,Titicaca Lake,Pero-Bolivia,-15.846188,-69.413048,1,1,0.047,8560.0,False,105.0,,Sedimentary (siliciclastic),Cwb,"Temperate, dry winter, warm summer",Temperate,False,9.2,997
+L185,Tonle Sap Lake,Cambodia,12.936574,104.018748,3,2,0.2839094329,7720.0,False,7.0,0.25,Carbonate/evaporite,Aw,"Tropical, savannah",Tropical,False,28.1,1354
+L186,Toolik Lake,USA,61.266161,-163.242291,1,1,1.4,0.3283179410264574,False,,,Sedimentary (siliciclastic),Dfc,"Cold, no dry season, cold summer",Continental,False,-0.2,588
+L187,Trout Lake,USA,46.034167,-89.676036,2,1,1.87,16.08,False,,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,4.9,857
+L188,Turawa Lake,Poland,50.724664,18.125316,1,0,,24.0,False,,,Glacial sediments,Dfb,"Cold, no dry season, warm summer",Continental,False,9.5,625
+L189,Tuzla Lake,Turkey,39.031369,35.818339,1,1,0.01397260274,30.0,False,,,Sedimentary (siliciclastic),BSk,"Arid, steppe, cold",Arid,False,11.2,367
+L190,Twelvemile Lake,USA,66.44949,-145.538028,2,2,1.0263236700684932,2.15,False,10.0,,Sedimentary (siliciclastic),BSk,"Arid, steppe, cold",Arid,False,-4.0,217
+L191,Tyrell Lake,Australia,-35.339326,142.828359,1,1,0.01707404,208.6,False,0.2,,Sedimentary (siliciclastic),BWk,"Arid, desert, cold",Arid,False,16.7,314
+L192,UEA artificial lake,UK,52.618333,1.239883,1,1,0.4752,0.08,False,3.4,,Glacial sediments,Cfb,"Temperate, no dry season, warm summer",Temperate,False,10.6,645
+L193,Urmia Lake,Iran,37.762085,45.359817,3,3,0.01158958844,5200.7,False,6.0,,Carbonate/evaporite,BSk,"Arid, steppe, cold",Arid,False,13.1,284
+L194,Vandercook Lake,USA,45.981878,-89.686685,1,1,0.008,0.3917444230644387,False,,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,4.9,853
+L195,Vico Lake,Italy,42.316663,12.1745,1,1,0.03602114653,12.93,False,,0.06,Volcanic,Csa,"Temperate, dry summer, hot summer",Temperate,False,13.0,759
+L196,Volvi Lake,Greece,40.680024,23.478918,1,0,,70.0,False,,,Sedimentary (siliciclastic),BSk,"Arid, steppe, cold",Arid,False,16.0,497
+L197,Væng Lake,Denmark,56.036038,9.654694,4,4,10.388125,0.16,False,1.2,74.0,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,8.3,798
+L198,Wabamun Lake,Canada,53.547374,-114.583597,1,1,0.00708319412,82.0,False,6.5,3.8,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,3.4,495
+L199,Waldsee Lake,Germany,51.620629,14.571377,2,1,0.14,0.0461935,True,2.74,,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,9.9,634
+L200,Welsby Lake,Australia,-26.965081,153.152849,1,1,4.0,0.088386,False,0.4,11.35,Sedimentary (siliciclastic),Cfa,"Temperate, no dry season, hot summer",Temperate,False,20.9,1384
+L201,West Long Lake,USA,46.23562,-89.501879,1,1,0.5,0.0339,False,4.75,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,4.6,883
+L202,Willersinnweiher,Germany,49.500034,8.39605,1,1,0.4,0.145,False,8.0,0.05,Sedimentary (siliciclastic),Cfb,"Temperate, no dry season, warm summer",Temperate,False,11.3,586
+L203,Williams Lake,USA,46.954506,-94.668221,6,6,0.375,0.36,False,5.2,,Crystalline/metamorphic,Dfb,"Cold, no dry season, warm summer",Continental,False,4.9,689
+L204,Wolf Lake,USA,44.324603,-89.350941,1,1,0.137,0.2101884497894515,False,,,Sedimentary (siliciclastic),Dfb,"Cold, no dry season, warm summer",Continental,False,7.3,841
+L205,Wood Lake,USA,43.978729,-89.511797,1,1,0.137,0.0024289029297073,False,,,Sedimentary (siliciclastic),Dfa,"Cold, no dry season, hot summer",Continental,False,7.9,843
+L206,Xiao Qaidam Lake,China,37.486126,95.508114,1,1,0.2786720322,99.4,False,2.6,,Sedimentary (siliciclastic),BWk,"Arid, desert, cold",Arid,False,2.3,80
+L207,Ximen Co Lake,China,33.378342,101.103493,1,1,1.03,,False,40.0,,Carbonate/evaporite,ET,"Polar, tundra",Polar,False,-3.1,892
+L208,Yunlong Lake,China,34.238515,117.156433,1,1,21.64419244,5.82,False,5.67,3.85,Sedimentary (siliciclastic),Cwa,"Temperate, dry winter, hot summer",Temperate,False,15.1,825
+L209,Ziway Lake,Ethiopia,7.989083,38.827539,2,2,0.046073022,440.04,False,25.0,,Volcanic,Aw,"Tropical, savannah",Tropical,False,20.0,814
+L210,Zumpango Lake,Mexico,19.784774,-99.138672,1,1,0.0002050728548,18.53,False,,,Sedimentary (siliciclastic),BSk,"Arid, steppe, cold",Arid,False,16.4,620
+L008,artificial lake Taiwan,Taiwan,22.446276,120.473625,1,1,6.764623176,3.0,False,,,Sedimentary (siliciclastic),Aw,"Tropical, savannah",Tropical,False,24.9,2042

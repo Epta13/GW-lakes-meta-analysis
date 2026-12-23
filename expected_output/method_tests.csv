@@ -1,0 +1,7 @@
+factor,n,adjustment_statistic,adjustment_effect_size,adjustment_p,within_method_n,within_method_methods,within_method_permutation_p
+Geology,275,H = 3.55,0.0,0.4708,275,8,0.6092
+Climate zone,275,H = 10.51,0.024,0.0326,275,8,0.0261
+Lake depth,99,rho = -0.12,0.016,0.2181,98,7,0.0972
+Latitude,275,rho = +0.09,0.009,0.1203,275,8,0.1311
+Temperature,275,rho = +0.01,0.0,0.9199,275,8,0.9951
+Precipitation,275,rho = +0.10,0.01,0.1032,275,8,0.0161

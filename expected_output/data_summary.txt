@@ -1,0 +1,1 @@
+314 records, 209 unique lakes (plus one record for a chain of seven lakes), 125 publications; 290 records with a discharge value used in the statistics from 202 lakes; median 0.3 cm/day

@@ -1,0 +1,28 @@
+Fig 1: lakes per discharge class (<0.1, 0.1-1, 1-10, >=10): [58, 74, 51, 19] ; below zero: 4 ; no value: 7 ; area not reported: 8
+Fig 1: lakes inside panel b (North America): 101 ; inside panel c (Europe): 39 ; all lakes drawn: 209
+saved results/figures/Figure1.png
+Fig 2a n = 298 {'Seepage meter': 67, 'Radioactive tracers': 46, 'Water budget': 45, 'Numerical models': 40, 'Major ions': 31, "Darcy's Law": 21, 'Stable isotopes': 14, 'Other': 34}
+Fig 2b n = 201 {'< 0.1': 36, '0.1–1': 63, '1–10': 30, '10–100': 28, '100–1k': 20, '1k–10k': 15, '≥ 10k': 9}
+Fig 2c n = 209 {'Tropical': 15, 'Arid': 32, 'Temperate': 69, 'Continental': 87, 'Polar': 6}
+saved results/figures/Figure2.png
+Fig 3: H = 8.27, p = 0.082, eta2H = 0.015, n = 290
+saved results/figures/Figure3.png
+Fig 4: Temperature effect = 0.000, p = 0.8584, n = 290
+Fig 4: Latitude effect = 0.006, p = 0.2072, n = 290
+Fig 4: Geology effect = 0.015, p = 0.0821, n = 290
+Fig 4: Climate zone effect = 0.023, p = 0.0307, n = 290
+Fig 4: Lake depth effect = 0.028, p = 0.0746, n = 113
+Fig 4: Precipitation effect = 0.048, p = 0.0002, n = 290
+Fig 4: Method (for comparison) effect = 0.183, p = 0.0000, n = 275
+saved results/figures/Figure4.png
+Fig 5: n = 44 {1: [20, 8, 7, 7, 2], 10: [9, 6, 8, 6, 15], 100: [4, 2, 3, 11, 24]}
+saved results/figures/Figure5.png
+Fig 6 band 0-500 mm: n = 41, median = 0.160, IQR = 0.014-0.750, min = -3.0339
+Fig 6 band 500-1000 mm: n = 137, median = 0.216, IQR = 0.040-1.030, min = -0.1104
+Fig 6 band 1000-1500 mm: n = 85, median = 0.575, IQR = 0.175-1.530, min = 0.0000
+Fig 6 band 1500-2000 mm: n = 18, median = 0.685, IQR = 0.239-2.336, min = 0.0119
+Fig 6 band 2000-4000 mm: n = 9, median = 3.900, IQR = 1.730-15.552, min = 0.6214
+Fig 6: rho = 0.219, p = 0.00018, n = 290
+saved results/figures/Figure6.png
+Fig 7: H = 55.9, p = 9.8e-10, eta2H = 0.183, n = 275
+saved results/figures/Figure7.png

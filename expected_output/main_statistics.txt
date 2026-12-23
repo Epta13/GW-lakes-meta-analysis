@@ -1,0 +1,24 @@
+records: 314, unique lakes: 209, publications: 125
+records with a discharge value: 290 from 202 lakes; with a method: 275
+median discharge: 0.300 cm/day; interquartile range 0.066-1.498
+
+RECORDS
+geology:       H = 8.27, p = 0.0821, eta2H = 0.015, n = 290 {'Carbonate/evaporite': 0.282, 'Crystalline/metamorphic': 0.64, 'Glacial sediments': 0.286, 'Sedimentary (siliciclastic)': 0.303, 'Volcanic': 0.104}
+climate zone:  H = 10.66, p = 0.0307, eta2H = 0.023, n = 290 {'Arid': 0.168, 'Continental': 0.34, 'Polar': 1.104, 'Temperate': 0.411, 'Tropical': 0.132}
+precipitation_calculated: rho = 0.219, rho2 = 0.048, p = 0.0002, n = 290
+lake depth (m): rho = -0.168, rho2 = 0.028, p = 0.0746, n = 113
+latitude: rho = 0.074, rho2 = 0.006, p = 0.2072, n = 290
+temperature_calculated: rho = 0.011, rho2 = 0.000, p = 0.8584, n = 290
+method:        H = 55.91, p = 0.0000, eta2H = 0.183, n = 275 {"Darcy's Law": 0.177, 'Major ions': 0.284, 'Numerical models': 0.043, 'Other': 0.092, 'Radioactive tracers': 0.655, 'Seepage meter': 1.4, 'Stable isotopes': 0.279, 'Water budget': 0.205}
+lake area (records not converted with lake area): rho = -0.149, rho2 = 0.022, p = 0.0653, n = 153
+
+LAKE MEDIANS
+geology:       H = 6.41, p = 0.1702, eta2H = 0.012, n = 202
+climate zone:  H = 6.17, p = 0.1871, eta2H = 0.011, n = 202
+precipitation_calculated: rho = 0.274, rho2 = 0.075, p = 0.0001, n = 202
+lake depth (m): rho = -0.153, rho2 = 0.023, p = 0.1519, n = 89
+latitude: rho = 0.062, rho2 = 0.004, p = 0.3782, n = 202
+temperature_calculated: rho = -0.004, rho2 = 0.000, p = 0.9562, n = 202
+
+PRECIPITATION (Fig. 6)
+records above 2000 mm/yr: 9, lowest discharge 0.621; highest precipitation of a record with net loss: 900 mm/yr

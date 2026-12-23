@@ -1,0 +1,83 @@
+file,column,type,unit,description,origin
+GW_lakes_records.csv,record_id,string,,Unique record identifier (R001–R314). One record = one groundwater-discharge estimate for one lake from one publication.,assigned
+GW_lakes_records.csv,source_id,string,,Identifier of the source publication (first-author surname and year); links to GW_lakes_sources.csv.,manual extraction
+GW_lakes_records.csv,publication_year,integer,,"Publication year. For records taken from the compilation of Rosenberry et al. (2015), the year of the original study.",manual extraction
+GW_lakes_records.csv,doi,string,,DOI of the source publication as recorded during extraction (empty where none was available).,manual extraction
+GW_lakes_records.csv,lake_id,string,,"Unique lake identifier (L001–L210); links to GW_lakes_lakes.csv. Lakes were resolved by coordinates, so lakes sharing a name have different IDs.",derived
+GW_lakes_records.csv,lake_name,string,,Lake name as given in the source publication.,manual extraction
+GW_lakes_records.csv,lake_name_unique,string,,"Disambiguated lake name used to identify unique lakes (e.g. ""Clear Lake (USA #2)"").",derived
+GW_lakes_records.csv,country,string,,Country in which the lake is located.,manual extraction
+GW_lakes_records.csv,region,string,,"State, province or region, where recorded.",manual extraction
+GW_lakes_records.csv,latitude,float,decimal degrees (WGS84),"Lake latitude, verified against the source publication and map sources.",manual extraction / verified
+GW_lakes_records.csv,longitude,float,decimal degrees (WGS84),"Lake longitude, verified against the source publication and map sources.",manual extraction / verified
+GW_lakes_records.csv,coordinate_check,string,,Outcome of the manual coordinate check (OK; Corrected; exact coordinates not available; other notes).,manual
+GW_lakes_records.csv,elevation_m,float,m a.s.l.,"Lake surface elevation from the Open-Topo-Data SRTM 30 m API (fallbacks: Elevation-API.io, GeoNames SRTM3).",automated lookup
+GW_lakes_records.csv,lake_area_km2,float,km²,Lake surface area used in the analysis.,see lake_area_source
+GW_lakes_records.csv,lake_area_source,string,,"Source of lake_area_km2: ""publication"" (taken from or checked against the source publication); ""OpenStreetMap polygon"" (calculated from OpenStreetMap Overpass water-body geometry); ""compiled (literature or online lookup; not re-checked)"".",derived
+GW_lakes_records.csv,lake_depth_m,float,m,Lake depth as reported in the source publication (mean or maximum as reported).,manual extraction
+GW_lakes_records.csv,lake_volume_m3,float,m³,Lake volume as reported in the source publication.,manual extraction
+GW_lakes_records.csv,watershed_area_km2,float,km²,Catchment area as reported in the source publication.,manual extraction
+GW_lakes_records.csv,gw_method_1,string,,"Primary method used to estimate groundwater discharge, as extracted. Codes: Seepage meter; Radioactive Elements (radon/radium tracers); Major Ions; Stable Isotopes; Water Budget; Darcy (Darcy's Law); GW Model (groundwater flow model); GW-SW (coupled groundwater–surface-water model); T (temperature- or heat-budget-based); Flow meters; Other Traces (other tracers); recharge (recharge-based estimate); Others.",manual extraction
+GW_lakes_records.csv,gw_method_2,string,,Second method reported in the same study (same codes as gw_method_1).,manual extraction
+GW_lakes_records.csv,gw_method_3,string,,Third method reported in the same study (same codes as gw_method_1).,manual extraction
+GW_lakes_records.csv,method_category,string,,"Method category used in the paper (8 categories): Seepage meter, Water budget, Radioactive tracers, Major ions, Numerical model (GW Model + GW-SW), Stable isotopes, Darcy's Law, Other (T, Flow meters, Other Traces, recharge, Others). Based on gw_method_1.",derived
+GW_lakes_records.csv,gw_discharge_m3_per_day,float,m³/day,"Volumetric groundwater discharge into the lake, where the source reported a volume (converted to m³/day from the reported unit and period).",manual extraction
+GW_lakes_records.csv,gw_discharge_cm_per_day,float,cm/day,Groundwater discharge into the lake per unit lake area (specific discharge). Reported areal fluxes were converted to cm/day; volumetric discharges were divided by lake area. Negative values (6 sources) are net exchanges where the lake loses water to groundwater. Empty where no value was reported.,manual extraction / converted
+GW_lakes_records.csv,discharge_derived_from_lake_area,boolean,,TRUE where gw_discharge_cm_per_day equals gw_discharge_m3_per_day divided by lake area (relative tolerance 0.1%). These values depend on lake area by construction and were excluded from tests involving lake area.,derived
+GW_lakes_records.csv,used_in_discharge_statistics,boolean,,TRUE for the 290 records used in the discharge statistics of the paper.,derived
+GW_lakes_records.csv,exclusion_reason,string,,Why a record is not used in the discharge statistics.,audit
+GW_lakes_records.csv,gw_share_of_lake_water_budget_reported,string,%,"Groundwater contribution to the lake water budget as reported in the source publication (text, may be a range).",manual extraction
+GW_lakes_records.csv,gw_share_of_lake_water_budget_pct,float,%,Numeric groundwater share of the lake water budget; for reported ranges the midpoint is used.,derived
+GW_lakes_records.csv,water_budget_share_note,string,,Note where the reported share refers to the catchment rather than the lake budget (excluded from the water-budget analysis).,audit
+GW_lakes_records.csv,bedrock_type,string,,Consolidated bedrock or sediment type at the lake (from online geological map services or the source publication; corrected to the publication where they disagreed).,automated lookup / audit
+GW_lakes_records.csv,bedrock_age,string,,Consolidated geological age of bedrock_type.,automated lookup
+GW_lakes_records.csv,geology_group,string,,Geology class used in the paper (5 groups): Volcanic; Crystalline; Sedimentary (siliciclastic); Carbonate/evaporite; Glacial sediments.,derived
+GW_lakes_records.csv,koppen_code,string,,"Köppen-Geiger climate class at the lake coordinates (Beck et al., 2023; 1991–2020; 0.1°; nearest pixel).",automated lookup
+GW_lakes_records.csv,koppen_description,string,,Description of koppen_code.,automated lookup
+GW_lakes_records.csv,climate_zone_broad,string,,"Broad climate zone (Tropical, Arid, Temperate, Continental, Polar) from the first letter of koppen_code.",derived
+GW_lakes_records.csv,mean_annual_temperature_C,float,°C,"Mean of the twelve monthly temperature normals 1991–2020 at the lake coordinates (Beck et al., 2023).",automated lookup
+GW_lakes_records.csv,mean_annual_precipitation_mm,float,mm/yr,"Sum of the twelve monthly precipitation normals 1991–2020 at the lake coordinates (Beck et al., 2023).",automated lookup
+GW_lakes_records.csv,audit_note,string,,Explanation of corrections made when the record was checked against its source publication (see GW_lakes_corrections_log.csv).,audit
+GW_lakes_lakes.csv,lake_id,string,,Unique lake identifier; links to GW_lakes_records.csv.,derived
+GW_lakes_lakes.csv,lake_name_unique,string,,Disambiguated lake name.,derived
+GW_lakes_lakes.csv,country,string,,Country.,manual extraction
+GW_lakes_lakes.csv,latitude,float,decimal degrees (WGS84),Lake latitude.,verified
+GW_lakes_lakes.csv,longitude,float,decimal degrees (WGS84),Lake longitude.,verified
+GW_lakes_lakes.csv,n_records,integer,,Number of records for the lake.,derived
+GW_lakes_lakes.csv,n_records_used,integer,,Number of records used in the discharge statistics.,derived
+GW_lakes_lakes.csv,gw_discharge_median_cm_per_day,float,cm/day,Median of the lake's records used in the statistics (empty for the 7 lakes without a usable value).,derived
+GW_lakes_lakes.csv,lake_area_km2,float,km²,Lake surface area.,see records table
+GW_lakes_lakes.csv,area_differs_between_records,boolean,,TRUE if records of this lake carry different areas.,derived
+GW_lakes_lakes.csv,lake_depth_m,float,m,Lake depth.,manual extraction
+GW_lakes_lakes.csv,gw_share_of_lake_water_budget_pct,float,%,Groundwater share of the lake water budget (44 lakes; ranges as midpoints; catchment shares excluded).,manual extraction
+GW_lakes_lakes.csv,geology_group,string,,Geology class (5 groups).,derived
+GW_lakes_lakes.csv,koppen_code,string,,"Köppen-Geiger class (Beck et al., 2023).",automated lookup
+GW_lakes_lakes.csv,koppen_description,string,,Description of koppen_code.,automated lookup
+GW_lakes_lakes.csv,climate_zone_broad,string,,Broad climate zone.,derived
+GW_lakes_lakes.csv,climate_differs_between_records,boolean,,TRUE if records of this lake fall in different climate classes.,derived
+GW_lakes_lakes.csv,mean_annual_temperature_C,float,°C,"Mean annual temperature 1991–2020 (Beck et al., 2023).",automated lookup
+GW_lakes_lakes.csv,mean_annual_precipitation_mm,float,mm/yr,"Mean annual precipitation 1991–2020 (Beck et al., 2023).",automated lookup
+GW_lakes_sources.csv,source_id,string,,Source publication identifier; links to GW_lakes_records.csv.,assigned
+GW_lakes_sources.csv,citation,string,,Full citation.,bibliography
+GW_lakes_sources.csv,doi,string,,DOI.,bibliography
+GW_lakes_sources.csv,lakes,string,,Lakes in the dataset sourced from this publication.,derived
+GW_lakes_sources.csv,n_lakes,integer,,Number of lakes from this publication.,derived
+GW_lakes_sources.csv,n_records,integer,,Number of records from this publication.,derived
+GW_lakes_corrections_log.csv,record_id,string,,Record affected; links to GW_lakes_records.csv.,audit
+GW_lakes_corrections_log.csv,lake_name,string,,Lake name.,audit
+GW_lakes_corrections_log.csv,source_id,string,,Source publication checked.,audit
+GW_lakes_corrections_log.csv,field,string,,Field (column of the original extraction sheet) that was corrected.,audit
+GW_lakes_corrections_log.csv,original_value,string,,Value in the original extraction sheet.,audit
+GW_lakes_corrections_log.csv,corrected_value,string,,Value after checking against the source publication.,audit
+GW_lakes_corrections_log.csv,reason,string,,Reason for the correction.,audit
+GW_lakes_corrections_log.csv,page_in_source,integer,,Page of the source publication where the value was checked (PDF page).,audit
+GW_lakes_screening.csv,screening_id,string,,Identifier of the publication in the screening list (S0001–S1685).,assigned
+GW_lakes_screening.csv,title,string,,Title of the publication.,Scopus
+GW_lakes_screening.csv,authors,string,,Authors.,Scopus
+GW_lakes_screening.csv,year,integer,,Publication year.,Scopus
+GW_lakes_screening.csv,journal,string,,Journal or other source title.,Scopus
+GW_lakes_screening.csv,scopus_url,string,,Link to the Scopus record.,Scopus
+GW_lakes_screening.csv,screening_status,string,,"screened (classified into a category); full text not accessible; not screened (screening stopped after 1,001 publications).",manual screening
+GW_lakes_screening.csv,category,integer,,Screening category 1–5 (empty if not screened or not accessible).,manual screening
+GW_lakes_screening.csv,category_description,string,,Meaning of the category.,manual screening
+GW_lakes_screening.csv,also_useful_for_methods,boolean,,TRUE if the publication was also flagged as useful for its methods.,manual screening

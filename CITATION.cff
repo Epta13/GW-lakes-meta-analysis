@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it and the paper it accompanies."
+title: "Code for 'Groundwater discharge to lakes: a global synthesis'"
+type: software
+version: 1.0.0
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/Epta13/GW-lakes-meta-analysis"
+authors:
+  - family-names: Lecher
+    given-names: Alanna
+    affiliation: "College of Arts and Sciences, Lynn University, Boca Raton, FL, USA"
+  - family-names: Olid
+    given-names: Carolina
+    affiliation: "UB-Geomodels Research Institute, Department of Earth and Ocean Dynamics, University of Barcelona, Spain"
+  - family-names: Duque
+    given-names: Carlos
+    affiliation: "Department of Geodynamics, University of Granada, Spain"
+  - family-names: Rodellas
+    given-names: Valentí
+    affiliation: "Departament de Física, Universitat Autònoma de Barcelona, Spain"
+  - family-names: Zahajská
+    given-names: Petra
+    affiliation: "Institute of Geological Sciences & Oeschger Center for Climate Change Research, Universität Bern, Switzerland"
+    email: petra.zahajska@unibe.ch

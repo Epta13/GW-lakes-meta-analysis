@@ -1,0 +1,7 @@
+{'factor': 'Geology', 'n': 275, 'adjustment_statistic': 'H = 3.55', 'adjustment_effect_size': 0.0, 'adjustment_p': np.float64(0.4708), 'within_method_n': 275, 'within_method_methods': 8, 'within_method_permutation_p': np.float64(0.6092)}
+{'factor': 'Climate zone', 'n': 275, 'adjustment_statistic': 'H = 10.51', 'adjustment_effect_size': np.float64(0.024), 'adjustment_p': np.float64(0.0326), 'within_method_n': 275, 'within_method_methods': 8, 'within_method_permutation_p': np.float64(0.0261)}
+{'factor': 'Lake depth', 'n': 99, 'adjustment_statistic': 'rho = -0.12', 'adjustment_effect_size': np.float64(0.016), 'adjustment_p': np.float64(0.2181), 'within_method_n': 98, 'within_method_methods': 7, 'within_method_permutation_p': np.float64(0.0972)}
+{'factor': 'Latitude', 'n': 275, 'adjustment_statistic': 'rho = +0.09', 'adjustment_effect_size': np.float64(0.009), 'adjustment_p': np.float64(0.1203), 'within_method_n': 275, 'within_method_methods': 8, 'within_method_permutation_p': np.float64(0.1311)}
+{'factor': 'Temperature', 'n': 275, 'adjustment_statistic': 'rho = +0.01', 'adjustment_effect_size': np.float64(0.0), 'adjustment_p': np.float64(0.9199), 'within_method_n': 275, 'within_method_methods': 8, 'within_method_permutation_p': np.float64(0.9951)}
+{'factor': 'Precipitation', 'n': 275, 'adjustment_statistic': 'rho = +0.10', 'adjustment_effect_size': np.float64(0.01), 'adjustment_p': np.float64(0.1032), 'within_method_n': 275, 'within_method_methods': 8, 'within_method_permutation_p': np.float64(0.0161)}
+saved results/method_tests.csv

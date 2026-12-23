@@ -1,0 +1,15 @@
+S1 Lake depth (m): rho = -0.168, p = 0.075, n = 113, negative = 3
+S1 Latitude (°): rho = 0.074, p = 0.207, n = 290, negative = 6
+S1 Temperature (°C): rho = 0.011, p = 0.858, n = 290, negative = 6
+saved results/figures/FigureS1.png
+S2 counts per period: {'Before 1990': 56, '1990–2010': 124, 'After 2010': 118}
+method       Seepage meter  Radioactive tracers  Major ions  Stable isotopes  Darcy's Law  Water budget  Numerical models  Other
+period                                                                                                                          
+Before 1990             31                    0          11                1            3             5                 1      4
+1990–2010               28                    8          13                6           11            21                16     21
+After 2010               8                   38           7                7            7            19                23      9
+saved results/figures/FigureS2.png
+S3 publications: 125 per decade: {1970: 3, 1980: 7, 1990: 12, 2000: 30, 2010: 41, 2020: 32}
+saved results/figures/FigureS3.png
+S4: plotted 283, omitted 7, median 0.300, IQR 0.066-1.498
+saved results/figures/FigureS4.png

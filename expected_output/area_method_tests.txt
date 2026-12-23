@@ -1,0 +1,8 @@
+===== published dataset | records with discharge: 290
+lake area among methods: H = 55.1, p = 1.4e-09, n = 255
+median area (km2): {"Darcy's Law": 1.35, 'Major ions': 0.16, 'Numerical models': 256.12, 'Other': 3.06, 'Radioactive tracers': 1.6, 'Seepage meter': 0.35, 'Stable isotopes': 0.95, 'Water budget': 92.13}
+area vs discharge, not converted: rho = -0.149, p = 0.065, n = 153, 95% bootstrap CI -0.30 to 0.01
+  1 signed log1p, records: n = 138, method | area p = 0.0170, area | method p = 0.067
+  2 log10, records > 0: n = 137, method | area p = 0.0001, area | method p = 0.065
+  3 ranks, records: n = 138, method | area p = 0.0000, area | method p = 0.042
+  4 lake medians: n = 103, method | area p = 0.0389, area | method p = 0.009

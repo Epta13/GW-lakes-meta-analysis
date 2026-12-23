@@ -1,0 +1,138 @@
+record_id,lake_name,source_id,field,original_value,corrected_value,reason,page_in_source
+R126,Lake Lucerne,2012_Kettle,GW discharge (cm/day),0.0073,0.073,Kettle 2012 Table 4 is in mm/day; mm/day was divided by 100 instead of 10,14.0
+R198,Perch Lake,2012_Kettle,GW discharge (cm/day),0.0014,0.014,Kettle 2012 Table 4 is in mm/day; mm/day was divided by 100 instead of 10,14.0
+R214,Pretty Lake,2012_Kettle,GW discharge (cm/day),0.02,0.2,Kettle 2012 Table 4 is in mm/day; mm/day was divided by 100 instead of 10,14.0
+R246,Sparkling Lake,2012_Kettle,GW discharge (cm/day),0.0079,0.079,Kettle 2012 Table 4 is in mm/day; mm/day was divided by 100 instead of 10,14.0
+R272,Titicaca Lake,2012_Kettle,GW discharge (cm/day),0.0046999999999999,0.047,Kettle 2012 Table 4 is in mm/day; mm/day was divided by 100 instead of 10,14.0
+R297,Waldsee Lake,2012_Kettle,GW discharge (cm/day),0.014,0.14,Kettle 2012 Table 4 is in mm/day; mm/day was divided by 100 instead of 10,14.0
+R301,Williams Lake,2012_Kettle,GW discharge (cm/day),0.036,0.36,Kettle 2012 Table 4 is in mm/day; mm/day was divided by 100 instead of 10,14.0
+R254,Starr Lake,2014_Lee,GW discharge (cm/day),23.97260273972603,0.23972603,Paper value 87.5 cm/yr was converted as if m/yr (x100 too high),7.0
+R197,Pátzcuaro Lake,2004_Bischoff,GW discharge (cm/day),66.07692308,0.18103267,Paper value 85.9e6 m3 per YEAR was entered as m3/day,1.0
+R197,Pátzcuaro Lake,2004_Bischoff,GW discharge (m3/day),85900000.0,235342.465753,Paper value 85.9e6 m3 per YEAR was entered as m3/day,1.0
+R283,Tyrell Lake,1992_Lyons,GW discharge (cm/day),0.1707403565,0.01707404,1.3e10 L/yr = 1.3e7 m3/yr; litres-to-m3 conversion was off by 10,12.0
+R283,Tyrell Lake,1992_Lyons,GW discharge (m3/day),356164.3835616438,35616.438356,1.3e10 L/yr = 1.3e7 m3/yr; litres-to-m3 conversion was off by 10,12.0
+R243,Snake Lake,1981_Anderson,GW discharge (cm/day),1.638888889e-06,0.1416,Paper value 5.9e-3 is in m3/s; it was entered as m3/day,11.0
+R243,Snake Lake,1981_Anderson,GW discharge (m3/day),0.0059,509.76,Paper value 5.9e-3 is in m3/s; it was entered as m3/day,11.0
+R103,Lacasse Lake,2017_Arnoux,GW discharge (cm/day),0.05926962156,0.59269622,"Lake area 27,164 m2 = 0.027164 km2 was entered as 0.27164 km2 (m2-to-km2 conversion)",10.0
+R024,Barco Lake,1996_Lee,GW discharge (cm/day),0.004805057955,0.00287516,"2,280 m3 is the total over the 20-month study (610 days) but was divided by 365 days",9.0
+R024,Barco Lake,1996_Lee,GW discharge (m3/day),6.246575342,3.737705,"2,280 m3 is the total over the 20-month study (610 days) but was divided by 365 days",9.0
+R059,Dongting Lake,2010_Dai,GW discharge (cm/day),6.825031023,2.04191502,70x10^8 m3 is the total for Sep-Dec 2006 (122 days); it was entered as 7.0x10^10 and divided by 365 days,5.0
+R059,Dongting Lake,2010_Dai,GW discharge (m3/day),192500000.0,57592213.114754,70x10^8 m3 is the total for Sep-Dec 2006 (122 days); it was entered as 7.0x10^10 and divided by 365 days,5.0
+R235,Sibayi Lake,2014_Weitz,GW discharge (cm/day),0.01124785959,0.13497432,Mean MONTHLY groundwater inflow (Table 3) was used as an annual value,6.0
+R235,Sibayi Lake,2014_Weitz,GW discharge (m3/day),7198.630136986301,86383.561644,Mean MONTHLY groundwater inflow (Table 3) was used as an annual value,6.0
+R099,Knappensee,2020_Opitz_2,GW discharge (cm/day),0.1704856787,0.13638854,Table 2 total covers 5 years (2014-2018) but was divided by 4 years,7.0
+R099,Knappensee,2020_Opitz_2,GW discharge (m3/day),937.6712328767125,750.136986,Table 2 total covers 5 years (2014-2018) but was divided by 4 years,7.0
+R103,Lacasse Lake,2017_Arnoux,lake area (km2),0.27164,0.027164,"m2-to-km2 conversion error (27,164 m2)",10.0
+R045,Cottonwood Lake,2005_Carroll,lake area (km2),1.494417264185695,0.02,Paper area replaces web-scraped/missing area,10.0
+R012,artificial lake Taiwan,2020_Tran,lake area (km2),4.43483682987361,3.0,Paper area replaces web-scraped/missing area,21.0
+R038,Clear Lake,2015_Rosenberry,lake area (km2),0.006715694271677,14.68,Paper area replaces web-scraped/missing area,17.0
+R042,Colgada Lake,2015_Rosenberry,lake area (km2),0.850077050505289,1.03,Paper area replaces web-scraped/missing area,17.0
+R058,Dimmock Pond,2015_Rosenberry,lake area (km2),0.0466626052996652,0.042,Paper area replaces web-scraped/missing area,17.0
+R061,East Lake Tohopekaliga,2015_Rosenberry,lake area (km2),48.43,46.8,Paper area replaces web-scraped/missing area,17.0
+R067,Five Mile Pond,2015_Rosenberry,lake area (km2),0.0026724608923776,0.143,Paper area replaces web-scraped/missing area,17.0
+R077,Great Salt Lake,2015_Rosenberry,lake area (km2),2500.0,4400.0,Paper area replaces web-scraped/missing area,17.0
+R078,Great Salt Lake,2015_Rosenberry,lake area (km2),2500.0,4400.0,Paper area replaces web-scraped/missing area,17.0
+R084,Hamilton Harbor,2015_Rosenberry,lake area (km2),0.0024260858159886,21.5,Paper area replaces web-scraped/missing area,17.0
+R085,Hamilton Harbor,2015_Rosenberry,lake area (km2),0.0024260858159886,21.5,Paper area replaces web-scraped/missing area,17.0
+R100,Knopp's Pond,2015_Rosenberry,lake area (km2),0.0234615911050573,0.251,Paper area replaces web-scraped/missing area,17.0
+R115,Lake Conway,2015_Rosenberry,lake area (km2),0.003391359098248,7.39,Paper area replaces web-scraped/missing area,17.0
+R125,Lake Lorraine,2015_Rosenberry,lake area (km2),0.1191636123920531,0.115,Paper area replaces web-scraped/missing area,17.0
+R127,Lake Lucerne,2015_Rosenberry,lake area (km2),0.1688693583753492,0.18,Paper area replaces web-scraped/missing area,17.0
+R140,Lake Sallie,2015_Rosenberry,lake area (km2),5.130210113064703,4.92,Paper area replaces web-scraped/missing area,17.0
+R145,Lake Washington,2015_Rosenberry,lake area (km2),0.0040609265873598,27.0,Paper area replaces web-scraped/missing area,18.0
+R151,Little Sandy Bottom Pond,2015_Rosenberry,lake area (km2),0.2435830139576395,0.219,Paper area replaces web-scraped/missing area,18.0
+R154,Loon Pond,2015_Rosenberry,lake area (km2),0.1041767095132864,0.102,Paper area replaces web-scraped/missing area,18.0
+R155,Lost Lake,2015_Rosenberry,lake area (km2),0.0024273691943367,0.575,Paper area replaces web-scraped/missing area,18.0
+R165,Mining Lake Plessa 117,2015_Rosenberry,lake area (km2),0.9083166917870906,0.95,Paper area replaces web-scraped/missing area,18.0
+R166,Mining Lake Plessa 117,2015_Rosenberry,lake area (km2),0.9083166917870906,0.95,Paper area replaces web-scraped/missing area,18.0
+R167,Mining Lake Plessa 117,2015_Rosenberry,lake area (km2),0.9083166917870906,0.95,Paper area replaces web-scraped/missing area,18.0
+R170,Mirror Lake,2015_Rosenberry,lake area (km2),1.336795751585823,0.15,Paper area replaces web-scraped/missing area,18.0
+R171,Mirror Lake,2015_Rosenberry,lake area (km2),1.336795751585823,0.15,Paper area replaces web-scraped/missing area,18.0
+R173,Mountain Lake,2015_Rosenberry,lake area (km2),0.4827080283560634,4.83,Paper area replaces web-scraped/missing area,19.0
+R179,Narrow Lake,2015_Rosenberry,lake area (km2),1.164003593499533,1.1,Paper area replaces web-scraped/missing area,18.0
+R180,Narrow Lake,2015_Rosenberry,lake area (km2),1.164003593499533,1.1,Paper area replaces web-scraped/missing area,18.0
+R181,Narrow Lake,2015_Rosenberry,lake area (km2),1.164003593499533,1.1,Paper area replaces web-scraped/missing area,18.0
+R182,Narrow Lake,2015_Rosenberry,lake area (km2),1.164003593499533,1.1,Paper area replaces web-scraped/missing area,18.0
+R183,Nashawannuck Pond,2015_Rosenberry,lake area (km2),0.1061670501765043,0.113,Paper area replaces web-scraped/missing area,18.0
+R217,Richmond Pond,2015_Rosenberry,lake area (km2),0.931936219580047,0.866,Paper area replaces web-scraped/missing area,18.0
+R229,Shingobee Lake,2015_Rosenberry,lake area (km2),0.675285709918312,0.65,Paper area replaces web-scraped/missing area,18.0
+R230,Shingobee Lake,2015_Rosenberry,lake area (km2),0.675285709918312,0.65,Paper area replaces web-scraped/missing area,18.0
+R231,Shingobee Lake,2015_Rosenberry,lake area (km2),0.675285709918312,0.65,Paper area replaces web-scraped/missing area,18.0
+R237,Silver Lake,2015_Rosenberry,lake area (km2),2.544592929933982,0.115,Paper area replaces web-scraped/missing area,18.0
+R255,Starr Lake,2015_Rosenberry,lake area (km2),0.498471688107635,0.54,Paper area replaces web-scraped/missing area,17.0
+R259,Stetson Pond,2015_Rosenberry,lake area (km2),0.3783393051630712,0.338,Paper area replaces web-scraped/missing area,18.0
+R009,Ammelshainersee/Moritzsee,2009_Schmidt,GW discharge (m3/day),100.0,100000.0,"Paper reports ~96,000-97,000 m3/day (campaign means); 100 was entered as m3/day instead of thousand m3/day (x1000)",8.0
+R009,Ammelshainersee/Moritzsee,2009_Schmidt,GW discharge (cm/day),0.01886792453,18.867925,"Paper reports ~96,000-97,000 m3/day (campaign means); 100 was entered as m3/day instead of thousand m3/day (x1000)",8.0
+R092,Issyk-Kul,1996_Zekster,GW discharge (m3/day),41095890.41,4109589.04,Paper gives 1.5 km3/yr; value had been entered as 15 km3/yr (x10),13.0
+R092,Issyk-Kul,1996_Zekster,GW discharge (cm/day),0.6589375199,0.06589375,Paper gives 1.5 km3/yr; value had been entered as 15 km3/yr (x10),13.0
+R050,Dart's Lake,1990_Schafran,GW discharge (cm/day),0.0005481505102,1.53,Paper Table 1 seepage rates are in L/m2/day (= mm/day); mean of 22 measurements 15.3 L/m2/day = 1.53 cm/day; m3/day = 0.0153 m/day x 0.56 km2,5.0
+R050,Dart's Lake,1990_Schafran,GW discharge (m3/day),3.069642857142857,8568.0,Paper Table 1 seepage rates are in L/m2/day (= mm/day); mean of 22 measurements 15.3 L/m2/day = 1.53 cm/day; m3/day = 0.0153 m/day x 0.56 km2,5.0
+R019,Badan,2021_Kong_2,GW method,,Radioactive Elements,Empty method filled from the paper: Radium mass balance models,12.0
+R054,Dead Sea,2021_Kong_2,GW method,,Radioactive Elements,Empty method filled from the paper: Radium mass balance,12.0
+R207,Poyang Lake,2021_Kong_2,GW method,,Radioactive Elements,Empty method filled from the paper: Ra and 228Ra mass balance,12.0
+R215,Qinghai Lake,2021_Kong_2,GW method,,Radioactive Elements,Empty method filled from the paper: Radium inventory model and (radium eddy diffusion model),12.0
+R136,"Lake Newnans, Lake Butler, Clear Lake, Lake Hunter, Lake Shipp, Lake Haines, and Lake Josephine",2021_Kong_2,GW method,,Radioactive Elements,Empty method filled from the paper: Radon mass balance box model,12.0
+R310,Ximen Co Lake,2021_Kong_2,GW method,,Radioactive Elements,Empty method filled from the paper: A radon mass balance model,12.0
+R240,"Simcoe, Lake",2021_Kong_2,GW method,,Radioactive Elements,Empty method filled from the paper: A steady state mass balance model,12.0
+R275,Tonle Sap Lake,,GW method,,Radioactive Elements,Empty method filled from the paper: 222Rn mass balance,1.0
+R276,Toolik Lake,2020_Dabrowski,GW method,,Radioactive Elements,Empty method filled from the paper: radon-derived (222Rn budget) per Paytan et al. 2015,17.0
+R079,Great Salt Lake,2021_Kong_2,GW method,,Seepage meter,Empty method filled from the paper: Seepage measurements,12.0
+R116,Lake Erie,2021_Kong_2,GW method,,Water Budget,Empty method filled from the paper: Water-budget,12.0
+R052,Dead Sea,2000_Al-Weshah,GW method,,Water Budget,Empty method filled from the paper: water-budget residual,6.0
+R088,Honda Lake,2006_Vicente,GW method,,Water Budget,"Empty method filled from the paper: water balance (two-week storage changes, surface inputs/outputs)",3.0
+R190,Nueva Lake,2006_Vicente,GW method,,Water Budget,Empty method filled from the paper: water balance,3.0
+R053,Dead Sea,2016_Siebert,GW method,,GW Model,Empty method filled from the paper: transient numerical groundwater flow models (finite elements),1.0
+R265,Taihu Lake,2005_Li,GW method,,Darcy,Empty method filled from the paper: analytical hydraulics (Darcy/Dupuit-type) model with field observations,2.0
+R126,Lake Lucerne,2012_Kettle,GW method,,T,Empty method filled from the paper: compiled from published lake heat budget studies (original method not specified),14.0
+R129,Lake Mendota,2012_Kettle,GW method,,T,Empty method filled from the paper: compiled from lake heat budget studies,14.0
+R169,Mirror Lake,2012_Kettle,GW method,,T,Empty method filled from the paper: compiled from lake heat budget studies,14.0
+R198,Perch Lake,2012_Kettle,GW method,,T,Empty method filled from the paper: compiled from published lake heat budget studies (original method not specified),14.0
+R214,Pretty Lake,2012_Kettle,GW method,,T,Empty method filled from the paper: compiled from published lake heat budget studies (original method not specified),14.0
+R241,Skærsø,2012_Kettle,GW method,,T,Empty method filled from the paper: compiled from published lake heat budget studies (original method not specified),14.0
+R246,Sparkling Lake,2012_Kettle,GW method,,T,Empty method filled from the paper: compiled from published lake heat budget studies (original method not specified),14.0
+R272,Titicaca Lake,2012_Kettle,GW method,,T,Empty method filled from the paper: compiled from published lake heat budget studies (original method not specified),14.0
+R297,Waldsee Lake,2012_Kettle,GW method,,T,Empty method filled from the paper: compiled from published lake heat budget studies (original method not specified),14.0
+R301,Williams Lake,2012_Kettle,GW method,,T,Empty method filled from the paper: compiled from published lake heat budget studies (original method not specified),14.0
+R010,Aral Sea,2004_Jarsjo,GW discharge (cm/day),0.0,0.478973,"Calculation slip: cm/day was 0 although the record has 8.22e7 m3/day (30 km3/yr); cm/day = m3/day / (17,160 km2 x 1e6) x 100",
+R093,Jasper Lake,2000_Turner,GW % from total water budget,0.45,45.0,Share entered as a fraction (0.45) instead of percent,2.0
+R093,Jasper Lake,2000_Turner,GW discharge (cm/day),0.0,0.075042,ESTIMATE (not a reported value): Turner 2000 gives lake inflow as ~45% groundwater and ~55% rainwater. Groundwater = rainfall on the lake x 45/55 = 335 mm/yr x 45/55 = 274.1 mm/yr = 0.075042 cm/day (precipitation from the sheet),2.0
+R027,Black Lake,,bedrock_type_consolidated,Glacial Till,Marl,"Tuccimei et al. 2005: cover-collapse sinkhole fed by the karst (Mesozoic–Cenozoic limestone) aquifer; extracted rock type ""marl"" (same as neighbouring Green Lake), consolidated value ""Glacial Till"" was a mapping error",
+R104,Laguna Tuyajto,,bedrock_type_consolidated,sedimentary,Ignimbrites,"Urrutia et al. 2019: ""complex volcanic aquifers""; ignimbrites and other volcanic formations control lake level; extracted rock type ""ignimbrites""",
+R164,Miage Lake,,bedrock_type_consolidated,sedimentary,Glacial Till,"Masetti et al. 2010: ice-contact lake dammed by moraine ridges of Miage Glacier; extracted rock type ""glacial sediment""",
+R207,Poyang Lake,,bedrock_type_consolidated,Dolomite,sedimentary,"Liao et al. 2020, Liu et al. 2022, Zhou et al. 2022: main aquifer is Quaternary unconsolidated alluvial-lacustrine sediment (karst-fissure aquifer of limited extent); consolidated value ""Dolomite"" came from the regional bedrock map",
+R203,Poyang Lake,,bedrock_type_consolidated,Dolomite,sedimentary,"Liao et al. 2020, Liu et al. 2022, Zhou et al. 2022: main aquifer is Quaternary unconsolidated alluvial-lacustrine sediment (karst-fissure aquifer of limited extent); consolidated value ""Dolomite"" came from the regional bedrock map",
+R204,Poyang Lake,,bedrock_type_consolidated,Dolomite,sedimentary,"Liao et al. 2020, Liu et al. 2022, Zhou et al. 2022: main aquifer is Quaternary unconsolidated alluvial-lacustrine sediment (karst-fissure aquifer of limited extent); consolidated value ""Dolomite"" came from the regional bedrock map",
+R205,Poyang Lake,,bedrock_type_consolidated,Dolomite,sedimentary,"Liao et al. 2020, Liu et al. 2022, Zhou et al. 2022: main aquifer is Quaternary unconsolidated alluvial-lacustrine sediment (karst-fissure aquifer of limited extent); consolidated value ""Dolomite"" came from the regional bedrock map",
+R206,Poyang Lake,,bedrock_type_consolidated,Dolomite,sedimentary,"Liao et al. 2020, Liu et al. 2022, Zhou et al. 2022: main aquifer is Quaternary unconsolidated alluvial-lacustrine sediment (karst-fissure aquifer of limited extent); consolidated value ""Dolomite"" came from the regional bedrock map",
+R208,Poyang Lake,,bedrock_type_consolidated,Dolomite,sedimentary,"Liao et al. 2020, Liu et al. 2022, Zhou et al. 2022: main aquifer is Quaternary unconsolidated alluvial-lacustrine sediment (karst-fissure aquifer of limited extent); consolidated value ""Dolomite"" came from the regional bedrock map",
+R209,Poyang Lake,,bedrock_type_consolidated,Dolomite,sedimentary,"Liao et al. 2020, Liu et al. 2022, Zhou et al. 2022: main aquifer is Quaternary unconsolidated alluvial-lacustrine sediment (karst-fissure aquifer of limited extent); consolidated value ""Dolomite"" came from the regional bedrock map",
+R210,Poyang Lake,,bedrock_type_consolidated,Dolomite,sedimentary,"Liao et al. 2020, Liu et al. 2022, Zhou et al. 2022: main aquifer is Quaternary unconsolidated alluvial-lacustrine sediment (karst-fissure aquifer of limited extent); consolidated value ""Dolomite"" came from the regional bedrock map",
+R211,Poyang Lake,,bedrock_type_consolidated,Dolomite,sedimentary,"Liao et al. 2020, Liu et al. 2022, Zhou et al. 2022: main aquifer is Quaternary unconsolidated alluvial-lacustrine sediment (karst-fissure aquifer of limited extent); consolidated value ""Dolomite"" came from the regional bedrock map",
+R212,Poyang Lake,,bedrock_type_consolidated,Dolomite,sedimentary,"Liao et al. 2020, Liu et al. 2022, Zhou et al. 2022: main aquifer is Quaternary unconsolidated alluvial-lacustrine sediment (karst-fissure aquifer of limited extent); consolidated value ""Dolomite"" came from the regional bedrock map",
+R027,Black Lake,2005_Tuccimei,GW method,Major Ions,Radioactive Elements,Tuccimei et al. 2005 (Table 2): groundwater velocity and discharge of Green Lake and Black Lake were calculated from the 222Rn budget; water chemistry (major ions) was used to characterise the waters. Primary and secondary method swapped.,Table 2
+R080,Green Lake,2005_Tuccimei,GW method,Major Ions,Radioactive Elements,Tuccimei et al. 2005 (Table 2): groundwater velocity and discharge of Green Lake and Black Lake were calculated from the 222Rn budget; water chemistry (major ions) was used to characterise the waters. Primary and secondary method swapped.,Table 2
+R027,Black Lake,2005_Tuccimei,GW discharge (cm/day),90,30.3518,"Tuccimei et al. 2005, Table 3: North Black Lake 41 cm/day (24 L/s), South Black Lake 4.9 cm/day (1.2 L/s); 90 cm/day is not derivable from the paper. Whole-lake value = total discharge 25.2 L/s (2177.28 m3/day, as extracted) divided by the area implied by the two velocities (5058 + 2116 = 7174 m2) = 30.35 cm/day. Lake area field (0.013 km2) left unchanged.",Table 3
+R021,Balkhash Lake,1974_Akhmedsafin,GW discharge (cm/day),0,(blank),"0 was a placeholder: source reports no groundwater inflow to the lake (Balkhash: abstract only, no value)",
+R041,Cociti Lake,2011_Bexfield,GW discharge (cm/day),0,(blank),0 was a placeholder: source reports no groundwater inflow to the lake (Cochiti: paper reports only seepage out of the lake),
+R044,Cottomwood Lake area,2003_Winter,GW discharge (cm/day),0,(blank),0 was a placeholder: source reports no groundwater inflow to the lake (Winter 2003 review: no value),
+R086,Harp Lake,2003_Winter,GW discharge (cm/day),0,(blank),0 was a placeholder: source reports no groundwater inflow to the lake (Winter 2003 review: no value),
+R087,Harp Lake,2014_Fu_2,GW discharge (cm/day),0,(blank),0 was a placeholder: source reports no groundwater inflow to the lake (Fu 2014 SWAT catchment model: no value),
+R091,Island Lake,2003_Winter,GW discharge (cm/day),0,(blank),0 was a placeholder: source reports no groundwater inflow to the lake (Winter 2003 review: no value),
+R186,Nasser Lake,2016_Ghoubachi,GW discharge (cm/day),0,(blank),0 was a placeholder: source reports no groundwater inflow to the lake (Nasser: paper reports only seepage out of the lake),
+R203,Poyang Lake,2015_Cai,GW discharge (cm/day),0,(blank),"0 was a placeholder: source reports no groundwater inflow to the lake (Cai 2015: GRACE index only, no flux)",
+R212,Poyang Lake,2023_Liu,GW discharge (cm/day),0,(blank),0 was a placeholder: source reports no groundwater inflow to the lake (Liu 2023 SWAT catchment model: no value),
+R213,Pretty Lake,2002_Anderson,GW discharge (cm/day),0,(blank),0 was a placeholder: source reports no groundwater inflow to the lake (Anderson 2002: flux not reported),
+R228,Shingobee Lake,2003_Winter,GW discharge (cm/day),0,(blank),0 was a placeholder: source reports no groundwater inflow to the lake (Winter 2003 review: no value),
+R277,Trout Lake,2003_Winter,GW discharge (cm/day),0,(blank),0 was a placeholder: source reports no groundwater inflow to the lake (Winter 2003 review: no value),
+R146,Landing Lake,2020_Dabrowski,lake area (km2),360000,0.36,Unit error: 3.6 x 10^5 m2 entered as km2; the source gives a surface area of approximately 0.36 km2,3.0
+R256,Stechlin Lake,2003_Winter,lake area (km2),4.52,4.25,Lake area taken from Kirillin et al. 2013 (4.25 km2) for all Stechlin records; 4.52 was a compiled value,
+R257,Stechlin Lake,2013_Kirillin,lake area (km2),4.52,4.25,"Kirillin et al. 2013, p. 2: surface area 4.25 km2 and average volume 96.88 x 10^6 m3",2.0
+R258,Stechlin Lake,2017_Perillon,lake area (km2),4.52,4.25,Lake area taken from Kirillin et al. 2013 (4.25 km2) for all Stechlin records; Perillon et al. 2017 give 4.2 km2,2.0
+R257,Stechlin Lake,2013_Kirillin,Lake volume (m3),9688000000,96880000,"Factor-100 error: Kirillin et al. 2013, p. 2: surface area 4.25 km2 and average volume 96.88 x 10^6 m3",2.0
+R257,Stechlin Lake,2013_Kirillin,GW discharge (cm/day),0.1088495575,0.1157647059,Recalculated from the extracted 4920 m3/day with the corrected lake area of 4.25 km2,
+R258,Stechlin Lake,2017_Perillon,GW discharge (m3/day),1410240,1326000,Derived value recalculated: 31.2 cm/day x corrected lake area of 4.25 km2,
+R290,Væng Lake,2016_Kazmierczak,GW % from total water budget,81,74,"Kazmierczak et al. 2016, p. 14: groundwater discharge equals 74% of the total water inputs (2013 budget); 81% is the value of Kazmierczak et al. 2021",14.0
+R275,Tonle Sap Lake,2021_Kong_2,used in discharge statistics,yes,no,"Duplicate of record R273 (the same measurement, quoted in a comparison table of another publication)",
+R207,Poyang Lake,2021_Kong_2,used in discharge statistics,yes,no,"Duplicate of record R206 (the same measurement, quoted in a comparison table of another publication)",
+R079,Great Salt Lake,2021_Kong_2,used in discharge statistics,yes,no,"Duplicate of record R077 (the same measurement, quoted in a comparison table of another publication)",
+R275,Tonle Sap Lake,2021_Kong_2,source,(blank),2021_Kong_2,"Source restored from the first extraction file: the value is a row of the comparison table in that publication, which cites Burnett et al. (2017)",
