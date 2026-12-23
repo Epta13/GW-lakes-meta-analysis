@@ -105,7 +105,7 @@ for sh in shapefile.Reader(str(REF / 'naturalearth_110m/ne_110m_land.shp')).shap
     pts = np.array(sh.points); parts = list(sh.parts) + [len(pts)]
     segs += [pts[parts[i]:parts[i + 1]] for i in range(len(parts) - 1)]
 QSH = ['#FFFFFF', '#BDBDBD', '#636363', '#000000']   # discharge class of the lake (its value in lake_level_data), white to black
-bins = [0, 1, 100, 10000, np.inf]; labs = ['< 1', '1–100', '100–10 000', '≥ 10 000']; sizes = [8, 16, 34, 64]
+bins = [0, 1, 100, 10000, np.inf]; labs = ['< 1', '1–100', '100–10,000', '≥ 10,000']; sizes = [8, 16, 34, 64]
 cls = pd.cut(lake.area_final_km2, bins, labels=False, right=False); has = lake.GW_merged.notna()
 WORLD = (-180, 180, -58, 84); NAM = (-128, -62, 24, 60); EUR = (-12, 42, 35, 71)   # lon min, lon max, lat min, lat max
 
@@ -217,7 +217,7 @@ ax.set_xlabel('Effect size ($\\eta^2_H$ or $\\rho^2$)')
 ax.legend(handles=[Patch(facecolor=ACC, edgecolor=ACC, label='p < 0.05'), Patch(facecolor='white', edgecolor=ACC, label='p ≥ 0.05')], loc='lower right', bbox_to_anchor=(1, 0.08))
 save(fig, 'Figure4.png')
 
-# ---------------- Figure 5: water and solute budgets ----------------
+# ---------------- Figure 7: water and solute budgets ----------------
 def pct(v):
     if pd.isna(v): return np.nan
     s = str(v).strip().rstrip('%')
@@ -234,11 +234,11 @@ cats = ['Minimal (< 1%)', 'Low (1–5%)', 'Moderate (5–15%)', 'High (15–50%)
 CC = ['#FFFFCC', '#A1DAB4', '#41B6C4', '#2C7FB8', '#253494']
 share = lambda c: pd.cut(100 * f * c / (f * c + 1 - f), bins=bbins, labels=cats).value_counts().reindex(cats).values
 S = {c: share(c) for c in (1, 10, 100)}
-print('Fig 5: n =', nw, {c: v.tolist() for c, v in S.items()})
+print('Fig 7: n =', nw, {c: v.tolist() for c, v in S.items()})
 style('open'); fig, (a, b) = plt.subplots(1, 2, figsize=(5.0, 3.0), gridspec_kw=dict(wspace=0.55, width_ratios=[1.25, 1]))
 a.bar(range(5), 100 * S[1] / nw, color=CC, edgecolor='0.25', linewidth=0.5, width=0.7)
 a.set_xticks(range(5)); a.set_xticklabels(['< 1', '1–5', '5–15', '15–50', '> 50'], fontsize=8.5)
-a.set_ylabel('Share of lakes (%)'); a.set_xlabel('Groundwater share of\nthe water budget (%)', fontsize=9); a.set_ylim(0, 50); panel_letter(a, 'a', dx=-0.3)
+a.set_ylabel('Share of lakes (%)'); a.set_xlabel('Groundwater contribution to\nthe water budget (%)', fontsize=9); a.set_ylim(0, 50); panel_letter(a, 'a', dx=-0.3)
 for j, c in enumerate((1, 10, 100)):
     bot = 0
     for i in range(5):
@@ -248,11 +248,11 @@ for j, c in enumerate((1, 10, 100)):
 b.set_xticks(range(3)); b.set_xticklabels(['1 ×', '10 ×', '100 ×'])
 b.set_xlabel('Solute concentration\nin groundwater relative\nto surface water', fontsize=9); b.set_ylabel('Share of lakes (%)'); b.set_ylim(0, 100)
 fig.legend(handles=[Patch(facecolor=CC[i], edgecolor='0.25', linewidth=0.5, label=cats[i]) for i in range(5)], ncol=3, loc='upper center',
-           bbox_to_anchor=(0.5, -0.16), columnspacing=1.0, handlelength=1.0, title='Groundwater share of the water budget', title_fontsize=9)
+           bbox_to_anchor=(0.5, -0.16), columnspacing=1.0, handlelength=1.0, title='Groundwater contribution to the water budget', title_fontsize=9)
 panel_letter(b, 'b', dx=-0.42)
-save(fig, 'Figure5.png')
+save(fig, 'Figure7.png')
 
-# ---------------- Figure 6: precipitation ----------------
+# ---------------- Figure 5: precipitation ----------------
 s = meas.dropna(subset=['GW_merged', 'precipitation_calculated']); r, p = stats.spearmanr(s.precipitation_calculated, s.GW_merged)
 neg = s.GW_merged < 0
 style('open'); fig, ax = plt.subplots(figsize=(4.6, 3.7))
@@ -273,19 +273,19 @@ for lo_, hi_ in zip(edges[:-1], edges[1:]):
     ax.hlines(med, lo_ + 25, min(hi_, 3900) - 25, color='black', linewidth=1.8, zorder=5)
     ax.vlines(xm, q1, q3, color='black', linewidth=0.9, zorder=5)
     ax.text(xm, 1000, f'{len(b)}', ha='center', va='bottom', fontsize=9, clip_on=False)
-    print(f'Fig 6 band {lo_}-{hi_} mm: n = {len(b)}, median = {med:.3f}, IQR = {q1:.3f}-{q3:.3f}, min = {b.min():.4f}')
+    print(f'Fig 5 band {lo_}-{hi_} mm: n = {len(b)}, median = {med:.3f}, IQR = {q1:.3f}-{q3:.3f}, min = {b.min():.4f}')
 from matplotlib.lines import Line2D as _L
 h, l = ax.get_legend_handles_labels()
 ax.legend(h + [_L([], [], color='black', linewidth=1.8)], l + ['median and interquartile\nrange per band'], loc='lower right', handlelength=1.2)
-print(f'Fig 6: rho = {r:.3f}, p = {p:.2g}, n = {len(s)}')
-save(fig, 'Figure6.png')
+print(f'Fig 5: rho = {r:.3f}, p = {p:.2g}, n = {len(s)}')
+save(fig, 'Figure5.png')
 
-# ---------------- Figure 7: methods ----------------
+# ---------------- Figure 6: methods ----------------
 sub = meas.dropna(subset=['method', 'GW_merged']); order = sub.groupby('method').GW_merged.median().sort_values().index.tolist()
 H, p, k, n, eta = kw(sub, 'method')
 style('open'); fig, ax = plt.subplots(figsize=(5.0, 3.4))
 violins(ax, [sub.loc[sub.method == g, 'GW_merged'].values for g in order], list(order), [METHOD_COL[o] for o in order])
 ptxt = 'p < 0.001' if p < 0.001 else f'p = {p:.3f}'
 ax.text(1, 1.02, f'H = {H:.1f}, df = {k - 1}, {ptxt}, $\\eta^2_H$ = {eta:.2f}', transform=ax.transAxes, ha='right', va='bottom', fontsize=9)
-print(f'Fig 7: H = {H:.1f}, p = {p:.2g}, eta2H = {eta:.3f}, n = {n}')
-save(fig, 'Figure7.png')
+print(f'Fig 6: H = {H:.1f}, p = {p:.2g}, eta2H = {eta:.3f}, n = {n}')
+save(fig, 'Figure6.png')

@@ -8,7 +8,7 @@ Two approaches, both on the records with a discharge value and a reported method
  B  Within-method permutation test: the statistic is the sum over the method categories of the within-method
     Kruskal-Wallis H (categorical factors) or of the within-method Spearman rho weighted by the number of records
     (continuous factors). Its null distribution comes from shuffling the factor values among records of the same
-    method only (10 000 permutations, fixed seed). One-sided for H, two-sided for rho.
+    method only (10,000 permutations, fixed seed). One-sided for H, two-sided for rho.
 """
 import sys
 from pathlib import Path

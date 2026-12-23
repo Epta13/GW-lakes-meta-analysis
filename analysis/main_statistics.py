@@ -40,7 +40,7 @@ print('\nLAKE MEDIANS')
 l = L.dropna(subset=['GW_merged'])
 print('geology:      ', kw(l, 'geology_group')); print('climate zone: ', kw(l, 'broad_climate'))
 for c in CON: print(f'{c}:', sp(l, c))
-print('\nPRECIPITATION (Fig. 6)')
+print('\nPRECIPITATION (Fig. 5)')
 hp = d[d.precipitation_calculated > 2000]
 print(f'records above 2000 mm/yr: {len(hp)}, lowest discharge {hp.GW_merged.min():.3f}; '
       f'highest precipitation of a record with net loss: {d[d.GW_merged < 0].precipitation_calculated.max():.0f} mm/yr')

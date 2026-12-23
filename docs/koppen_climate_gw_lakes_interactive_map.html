@@ -27,7 +27,7 @@ for (const l of LAKES) {
   const m = L.circleMarker([l.lat, l.lon], {radius: 7, color: col, weight: 3, fillColor: l.q === null ? '#FFFFFF' : FILL[cls(l.q)], fillOpacity: l.q === null ? 0 : 0.95, dashArray: l.q === null ? '2 3' : null});
   let h = '<div class="pop"><h3>' + esc(l.n) + '</h3>' + esc(l.c || '') + '<br>Climate: ' + esc(l.k || l.z || '–') + '<br>Geology: ' + esc(l.g || '–') +
     '<br>Lake area: ' + l.a + ' km²; depth: ' + l.dp + ' m<br>Median groundwater discharge: <b>' + (l.q === null ? 'no value' : l.q + ' cm/day') + '</b>' +
-    (l.w !== '–' ? '<br>Groundwater share of the water budget: ' + l.w + ' %' : '') +
+    (l.w !== '–' ? '<br>Groundwater contribution to the water budget: ' + l.w + ' %' : '') +
     '<table><tr><th>Year</th><th>Method</th><th>cm/day</th><th>Source</th></tr>';
   for (const r of l.r) h += '<tr><td>' + (r.y || '–') + '</td><td>' + esc(r.m) + '</td><td>' + (r.q === null ? '–' : r.q) + '</td><td>' +
     (r.d ? '<a target="_blank" rel="noopener" href="https://doi.org/' + encodeURI(r.d) + '">' + esc(r.s) + '</a>' : esc(r.s)) + '</td></tr>';

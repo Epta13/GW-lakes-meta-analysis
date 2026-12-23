@@ -15,14 +15,14 @@ Fig 4: Lake depth effect = 0.028, p = 0.0746, n = 113
 Fig 4: Precipitation effect = 0.048, p = 0.0002, n = 290
 Fig 4: Method (for comparison) effect = 0.183, p = 0.0000, n = 275
 saved results/figures/Figure4.png
-Fig 5: n = 44 {1: [20, 8, 7, 7, 2], 10: [9, 6, 8, 6, 15], 100: [4, 2, 3, 11, 24]}
-saved results/figures/Figure5.png
-Fig 6 band 0-500 mm: n = 41, median = 0.160, IQR = 0.014-0.750, min = -3.0339
-Fig 6 band 500-1000 mm: n = 137, median = 0.216, IQR = 0.040-1.030, min = -0.1104
-Fig 6 band 1000-1500 mm: n = 85, median = 0.575, IQR = 0.175-1.530, min = 0.0000
-Fig 6 band 1500-2000 mm: n = 18, median = 0.685, IQR = 0.239-2.336, min = 0.0119
-Fig 6 band 2000-4000 mm: n = 9, median = 3.900, IQR = 1.730-15.552, min = 0.6214
-Fig 6: rho = 0.219, p = 0.00018, n = 290
-saved results/figures/Figure6.png
-Fig 7: H = 55.9, p = 9.8e-10, eta2H = 0.183, n = 275
+Fig 7: n = 44 {1: [20, 8, 7, 7, 2], 10: [9, 6, 8, 6, 15], 100: [4, 2, 3, 11, 24]}
 saved results/figures/Figure7.png
+Fig 5 band 0-500 mm: n = 41, median = 0.160, IQR = 0.014-0.750, min = -3.0339
+Fig 5 band 500-1000 mm: n = 137, median = 0.216, IQR = 0.040-1.030, min = -0.1104
+Fig 5 band 1000-1500 mm: n = 85, median = 0.575, IQR = 0.175-1.530, min = 0.0000
+Fig 5 band 1500-2000 mm: n = 18, median = 0.685, IQR = 0.239-2.336, min = 0.0119
+Fig 5 band 2000-4000 mm: n = 9, median = 3.900, IQR = 1.730-15.552, min = 0.6214
+Fig 5: rho = 0.219, p = 0.00018, n = 290
+saved results/figures/Figure5.png
+Fig 6: H = 55.9, p = 9.8e-10, eta2H = 0.183, n = 275
+saved results/figures/Figure6.png

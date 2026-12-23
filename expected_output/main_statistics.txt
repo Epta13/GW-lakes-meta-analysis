@@ -20,5 +20,5 @@ lake depth (m): rho = -0.153, rho2 = 0.023, p = 0.1519, n = 89
 latitude: rho = 0.062, rho2 = 0.004, p = 0.3782, n = 202
 temperature_calculated: rho = -0.004, rho2 = 0.000, p = 0.9562, n = 202
 
-PRECIPITATION (Fig. 6)
+PRECIPITATION (Fig. 5)
 records above 2000 mm/yr: 9, lowest discharge 0.621; highest precipitation of a record with net loss: 900 mm/yr
