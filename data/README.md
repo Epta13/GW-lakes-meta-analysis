@@ -1,7 +1,7 @@
 # Data
 
-Copy of the dataset published at Zenodo: *Groundwater discharge to lakes: a global literature-derived dataset*, version 1.0.0
-(DOI added with release 1.0.0; licence CC BY 4.0). The Zenodo record is the version to cite; it also contains the full README of the dataset.
+Copy of the dataset published at Zenodo: *Groundwater discharge to lakes: a global literature-derived dataset*, version 1.0.0,
+https://doi.org/10.5281/zenodo.25557651 (licence CC BY 4.0). The Zenodo record is the version to cite; it also contains the full README of the dataset.
 
 | File | Contents |
 |---|---|

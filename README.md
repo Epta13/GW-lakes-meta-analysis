@@ -4,7 +4,7 @@ Code that reproduces every statistic and figure of the paper
 
 > Lecher, A., Olid, C., Duque, C., Rodellas, V., and Zahajská, P.: Groundwater discharge to lakes: a global synthesis, manuscript in preparation, 2026.
 
-- **Dataset:** Zenodo (DOI added with release 1.0.0; a copy is in `data/`)
+- **Dataset:** Zenodo, https://doi.org/10.5281/zenodo.25557651 (a copy is in `data/`)
 - **Archived version of this code:** Zenodo (DOI added with release 1.0.0)
 - **Interactive map of the lakes:** https://epta13.github.io/GW-lakes-meta-analysis/koppen_climate_gw_lakes_interactive_map.html
 
