@@ -3,7 +3,8 @@ message: "If you use this code, please cite it and the paper it accompanies."
 title: "Code for 'Groundwater discharge to lakes: a global synthesis'"
 type: software
 version: 1.0.0
-date-released: "2026-12-15"
+date-released: "2026-12-23"
+doi: 10.5281/zenodo.25558305
 license: MIT
 repository-code: "https://github.com/Epta13/GW-lakes-meta-analysis"
 authors:
