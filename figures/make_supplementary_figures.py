@@ -40,7 +40,7 @@ def save(fig, name):
 
 m, _ = load()
 
-# ---------------- Figure S1: depth, latitude, temperature ----------------
+# ---------------- Figure S2: depth, latitude, temperature ----------------
 fig, axes = plt.subplots(1, 3, figsize=(5.0, 2.7), sharey=True, gridspec_kw=dict(wspace=0.1))
 tk = [-1, -0.1, -0.01, 0, 0.01, 0.1, 1, 10, 100]
 for ax, (col, lab), letter in zip(axes, [('lake depth (m)', 'Lake depth (m)'), ('latitude', 'Latitude (°)'),
@@ -55,9 +55,9 @@ for ax, (col, lab), letter in zip(axes, [('lake depth (m)', 'Lake depth (m)'), (
     ax.text(-0.02, 1.03, letter, transform=ax.transAxes, fontsize=12, fontweight='bold', ha='left', va='bottom')
     print(f'S1 {lab}: rho = {r:.3f}, p = {p:.3f}, n = {len(s)}, negative = {int(neg.sum())}')
 axes[0].set_ylabel(QL)
-save(fig, 'FigureS1.png')
+save(fig, 'FigureS2.png')
 
-# ---------------- Figure S2: methods by period ----------------
+# ---------------- Figure S4: methods by period ----------------
 ORDER = ['Seepage meter', 'Radioactive tracers', 'Major ions', 'Stable isotopes', "Darcy's Law", 'Water budget', 'Numerical models', 'Other']
 d = m.dropna(subset=['method']).copy()
 d['period'] = pd.cut(d.year, [0, 1989, 2010, 3000], labels=['Before 1990', '1990–2010', 'After 2010'])
@@ -72,7 +72,7 @@ for c in ORDER:
 ax.set_yticks(range(len(share))); ax.set_yticklabels([f'{p}\n(n = {n})' for p, n in zip(share.index, t.sum(1))], fontsize=9)
 ax.invert_yaxis(); ax.set_xlim(0, 100); ax.set_xlabel('Share of records (%)')
 ax.legend(ncol=3, loc='upper center', bbox_to_anchor=(0.4, -0.3), handlelength=1.0, columnspacing=1.0)
-save(fig, 'FigureS2.png')
+save(fig, 'FigureS4.png')
 
 # ---------------- Figure S3: publications per year ----------------
 m['paper'] = m['pdf file name'].fillna(m['DOI'])
@@ -91,7 +91,7 @@ ax.set_ylim(0, cnt.max() + 3); ax.yaxis.set_major_locator(MaxNLocator(integer=Tr
 ax.set_xlabel('Publication year'); ax.set_ylabel('Number of publications')
 save(fig, 'FigureS3.png')
 
-# ---------------- Figure S4: distribution of discharge ----------------
+# ---------------- Figure S1: distribution of discharge ----------------
 d = m.dropna(subset=['GW_merged']); pos = d.GW_merged[d.GW_merged > 0]; med = d.GW_merged.median()
 bins = np.arange(np.floor(np.log10(pos.min())), np.ceil(np.log10(pos.max())) + 0.25, 0.25)
 fig, ax = plt.subplots(figsize=(4.2, 3.0))
@@ -103,4 +103,4 @@ names = {-3: '0.001', -2: '0.01', -1: '0.1', 0: '1', 1: '10', 2: '100', 3: '1000
 ax.set_xticks(tks); ax.set_xticklabels([names.get(v, f'$10^{{{v}}}$') for v in tks])
 ax.set_xlabel(QL + ', log scale'); ax.set_ylabel('Number of records')
 print(f'S4: plotted {len(pos)}, omitted {len(d) - len(pos)}, median {med:.3f}, IQR {d.GW_merged.quantile(.25):.3f}-{d.GW_merged.quantile(.75):.3f}')
-save(fig, 'FigureS4.png')
+save(fig, 'FigureS1.png')
