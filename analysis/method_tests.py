@@ -1,6 +1,6 @@
 """Are the six environmental factors associated with discharge once the measurement method is accounted for?
 
-Usage:  python analysis/method_tests.py [output csv]      (default: results/method_tests.csv; Table S3 of the Supplement)
+Usage:  python analysis/method_tests.py [output csv]      (default: results/method_tests.csv; Supporting Information Table S2)
 
 Two approaches, both on the records with a discharge value and a reported method:
  A  Method-median adjustment: signed log1p discharge minus the median of its method category, then the

@@ -1,4 +1,4 @@
-"""Tests of the six environmental factors within each measurement method (Supplementary Table S2).
+"""Tests of the six environmental factors within each measurement method (mentioned in the Results of the paper; the table is in expected_output/within_method_tests.csv).
 
 Usage:  python analysis/within_method_tests.py [output csv]      (default: results/within_method_tests.csv)
 For every method category with at least 20 records: Kruskal-Wallis test (geology, climate zone; groups with at

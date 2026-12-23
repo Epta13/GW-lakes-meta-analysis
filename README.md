@@ -27,10 +27,10 @@ digit with other versions.
 
 | Script | In the paper |
 |---|---|
-| `analysis/main_statistics.py` | Kruskal-Wallis tests and Spearman correlations of discharge with geology, climate zone, lake depth, latitude, temperature, precipitation, method and lake area (Sect. 3; Figs. 3, 4, 6, 7) |
-| `analysis/method_tests.py` | Factors after accounting for the method: method-median adjustment and within-method permutation test (Sect. 2.4; Table S3) |
-| `analysis/area_method_tests.py` | Lake area among methods; method and lake area in four model specifications (Sect. 3) |
-| `analysis/within_method_tests.py` | Tests within each method category (Table S2) |
+| `analysis/main_statistics.py` | Kruskal-Wallis tests and Spearman correlations of discharge with geology, climate zone, lake depth, latitude, temperature, precipitation, method and lake area (Results; Figs. 3–6) |
+| `analysis/method_tests.py` | Factors after accounting for the method: method-median adjustment and within-method permutation test (Supporting Information Table S2) |
+| `analysis/area_method_tests.py` | Lake area among methods; method and lake area in four model specifications (Results) |
+| `analysis/within_method_tests.py` | Tests within each method category (mentioned in the Results; full table in `expected_output/within_method_tests.csv`) |
 | `analysis/random_forest.py` | Random forest model: grouped cross-validation repeated over 100 fold assignments, and permutation importance (Supporting Information) |
 | `figures/make_figures.py` | Figures 1–7 |
 | `figures/make_supplementary_figures.py` | Figures S1–S4 |

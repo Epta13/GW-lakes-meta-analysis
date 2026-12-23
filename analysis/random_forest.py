@@ -1,4 +1,4 @@
-"""Random forest model of discharge from the six environmental factors (Sect. S1 of the Supplement).
+"""Random forest model of discharge from the six environmental factors (Supporting Information, Random forest analysis).
 
 Usage:  python analysis/random_forest.py [number of fold assignments, default 100] [number of permutations, default 99]
 
