@@ -50,7 +50,7 @@ analysis/          statistics; gwdata.py loads the data
 figures/           figure scripts
 data/              copy of the published dataset (CC BY 4.0)
 reference_data/    Köppen-Geiger raster (Beck et al., 2023) and Natural Earth land outline, for Figure 1
-docs/              interactive map (served by GitHub Pages)
+docs/              interactive map (served by GitHub Pages); method_classification.md: scheme used to record methods at screening
 expected_output/   output of the run behind the paper
 ```
 
